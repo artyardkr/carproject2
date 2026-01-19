@@ -1,0 +1,1285 @@
+{
+  "car_id": "40841427",
+  "vehicle_id": "40841427",
+  "crawled_at": "2025-12-01T23:59:37.694530",
+  "detail": {
+    "carId": 40841427,
+    "manufacturer": "기아",
+    "model": "더 뉴 기아 레이",
+    "grade": "시그니처",
+    "gradeDetail": null,
+    "yearMonth": "202312",
+    "formYear": "2024",
+    "price": 1550,
+    "mileage": 22931,
+    "fuel": "가솔린",
+    "transmission": "오토",
+    "optionCodes": [
+      "001",
+      "004",
+      "005",
+      "006",
+      "007",
+      "008",
+      "014",
+      "015",
+      "017",
+      "019",
+      "020",
+      "022",
+      "023",
+      "024",
+      "026",
+      "027",
+      "030",
+      "031",
+      "032",
+      "033",
+      "034",
+      "055",
+      "056",
+      "057",
+      "058",
+      "063",
+      "068",
+      "072",
+      "074",
+      "082",
+      "086",
+      "088",
+      "096",
+      "097"
+    ],
+    "options": [
+      {
+        "code": "001",
+        "name": "에어백(운전석)"
+      },
+      {
+        "code": "004",
+        "name": "에어백(조수석)"
+      },
+      {
+        "code": "005",
+        "name": "에어백(사이드)"
+      },
+      {
+        "code": "006",
+        "name": "ABS"
+      },
+      {
+        "code": "007",
+        "name": "자동변속기"
+      },
+      {
+        "code": "008",
+        "name": "파워스티어링"
+      },
+      {
+        "code": "014",
+        "name": "선루프"
+      },
+      {
+        "code": "015",
+        "name": "가죽시트"
+      },
+      {
+        "code": "017",
+        "name": "열선시트(앞)"
+      },
+      {
+        "code": "019",
+        "name": "통풍시트(앞)"
+      },
+      {
+        "code": "020",
+        "name": "전동시트(운전석)"
+      },
+      {
+        "code": "022",
+        "name": "네비게이션"
+      },
+      {
+        "code": "023",
+        "name": "후방카메라"
+      },
+      {
+        "code": "024",
+        "name": "후방감지센서"
+      },
+      {
+        "code": "026",
+        "name": "크루즈컨트롤"
+      },
+      {
+        "code": "027",
+        "name": "스마트키"
+      },
+      {
+        "code": "030",
+        "name": "HID헤드램프"
+      },
+      {
+        "code": "031",
+        "name": "LED헤드램프"
+      },
+      {
+        "code": "032",
+        "name": "자동에어컨"
+      },
+      {
+        "code": "033",
+        "name": "전자식주차브레이크"
+      },
+      {
+        "code": "034",
+        "name": "열선핸들"
+      },
+      {
+        "code": "055",
+        "name": "전방충돌경고"
+      },
+      {
+        "code": "056",
+        "name": "자동긴급제동"
+      },
+      {
+        "code": "057",
+        "name": "어라운드뷰"
+      },
+      {
+        "code": "058",
+        "name": "헤드업디스플레이"
+      },
+      {
+        "code": "063",
+        "name": "통합주행모드"
+      },
+      {
+        "code": "068",
+        "name": "옵션_068"
+      },
+      {
+        "code": "072",
+        "name": "무선충전"
+      },
+      {
+        "code": "074",
+        "name": "애플카플레이"
+      },
+      {
+        "code": "082",
+        "name": "버튼시동"
+      },
+      {
+        "code": "086",
+        "name": "2열파워시트"
+      },
+      {
+        "code": "088",
+        "name": "메모리시트"
+      },
+      {
+        "code": "096",
+        "name": "패들시프트"
+      },
+      {
+        "code": "097",
+        "name": "전동식파킹브레이크"
+      }
+    ]
+  },
+  "insurance": {
+    "carNum": "102오3709",
+    "total": "총 15건",
+    "summary": "용도 변경 이력이 없는 차량이네요!",
+    "timeline": [
+      {
+        "date": "23년 12월",
+        "contents": [
+          {
+            "title": "신차 출고(개인 명의)",
+            "sub": "서울특별시 강남구\n신차 출고가 1,870만원",
+            "layerData": {
+              "flag": "INDIVIDUAL",
+              "content": [
+                {
+                  "name": "제작국가",
+                  "value": "대한민국"
+                },
+                {
+                  "name": "제작일시",
+                  "value": "2023년 12월 02일"
+                },
+                {
+                  "name": "최초등록일",
+                  "value": "2023년 12월 08일"
+                },
+                {
+                  "name": "신차 정가",
+                  "value": "1,770만원"
+                },
+                {
+                  "name": "신차 출고가",
+                  "value": "1,870만원"
+                },
+                {
+                  "name": "최초 구매자",
+                  "value": "정보없음"
+                },
+                {
+                  "name": "구매 시 주소",
+                  "value": "서울특별시 강남구"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "24년 03월",
+        "contents": [
+          {
+            "title": "내차 피해 발생 후 보험 처리",
+            "sub": "총 75만원",
+            "layerData": {
+              "flag": "USE_MY_INSURANCE",
+              "content": [
+                {
+                  "name": "발생일자",
+                  "value": "2024년 03월 30일"
+                },
+                {
+                  "name": "처리유형",
+                  "value": "내차 피해"
+                },
+                {
+                  "name": "총 수리비",
+                  "value": "75만원"
+                }
+              ],
+              "tableData": {
+                "partPrice": "30만원",
+                "laborPrice": "17만원",
+                "paintingPrice": "27만원"
+              },
+              "isUnRepairedCase": false
+            }
+          }
+        ]
+      },
+      {
+        "date": "24년 04월",
+        "contents": [
+          {
+            "title": "정비/수리 이력",
+            "sub": "주행거리 3,033km",
+            "layerData": {
+              "content": [
+                {
+                  "name": "입고일자",
+                  "value": "2024년 04월 01일"
+                },
+                {
+                  "name": "완료일자",
+                  "value": "2024년 04월 11일"
+                },
+                {
+                  "name": "정비업체",
+                  "value": "(주)도곡공업사"
+                },
+                {
+                  "name": "정비업체 주소",
+                  "value": "서울특별시 강남구 도곡동"
+                },
+                {
+                  "name": "주행거리",
+                  "value": "3,033km"
+                }
+              ],
+              "historyList": [
+                "백도어"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "24년 06월",
+        "contents": [
+          {
+            "title": "내차 피해 발생 후 보험 처리",
+            "sub": "총 94만원",
+            "layerData": {
+              "flag": "USE_MY_INSURANCE",
+              "content": [
+                {
+                  "name": "발생일자",
+                  "value": "2024년 06월 21일"
+                },
+                {
+                  "name": "처리유형",
+                  "value": "내차 피해"
+                },
+                {
+                  "name": "총 수리비",
+                  "value": "94만원"
+                }
+              ],
+              "tableData": {
+                "partPrice": "23만원",
+                "laborPrice": "11만원",
+                "paintingPrice": "59만원"
+              },
+              "isUnRepairedCase": false
+            }
+          },
+          {
+            "title": "내차 피해 발생 후 보험 처리",
+            "sub": "총 101만원",
+            "layerData": {
+              "flag": "USE_MY_INSURANCE",
+              "content": [
+                {
+                  "name": "발생일자",
+                  "value": "2024년 06월 21일"
+                },
+                {
+                  "name": "처리유형",
+                  "value": "내차 피해"
+                },
+                {
+                  "name": "총 수리비",
+                  "value": "101만원"
+                }
+              ],
+              "tableData": {
+                "partPrice": "41만원",
+                "laborPrice": "28만원",
+                "paintingPrice": "31만원"
+              },
+              "isUnRepairedCase": false
+            }
+          }
+        ]
+      },
+      {
+        "date": "24년 09월",
+        "contents": [
+          {
+            "title": "타차 가해 발생 후 보험 처리",
+            "sub": "총 410만원",
+            "layerData": {
+              "flag": "PROPERTY_DAMAGE",
+              "content": [
+                {
+                  "name": "발생일자",
+                  "value": "2024년 09월 26일"
+                },
+                {
+                  "name": "처리유형",
+                  "value": "타차 가해"
+                },
+                {
+                  "name": "총 수리비",
+                  "value": "410만원"
+                }
+              ],
+              "tableData": {
+                "partPrice": "255만원",
+                "laborPrice": "52만원",
+                "paintingPrice": "102만원"
+              },
+              "isUnRepairedCase": false
+            }
+          }
+        ]
+      },
+      {
+        "date": "25년 03월",
+        "contents": [
+          {
+            "title": "내차 피해 발생 후 보험 처리",
+            "sub": "총 178만원",
+            "layerData": {
+              "flag": "USE_MY_INSURANCE",
+              "content": [
+                {
+                  "name": "발생일자",
+                  "value": "2025년 03월 31일"
+                },
+                {
+                  "name": "처리유형",
+                  "value": "내차 피해"
+                },
+                {
+                  "name": "총 수리비",
+                  "value": "178만원"
+                }
+              ],
+              "tableData": {
+                "partPrice": "38만원",
+                "laborPrice": "57만원",
+                "paintingPrice": "82만원"
+              },
+              "isUnRepairedCase": false
+            }
+          },
+          {
+            "title": "타차 가해 발생 후 보험 처리",
+            "sub": "총 35만원",
+            "layerData": {
+              "flag": "PROPERTY_DAMAGE",
+              "content": [
+                {
+                  "name": "발생일자",
+                  "value": "2025년 03월 31일"
+                },
+                {
+                  "name": "처리유형",
+                  "value": "타차 가해"
+                },
+                {
+                  "name": "총 수리비",
+                  "value": "35만원"
+                }
+              ],
+              "tableData": {
+                "partPrice": "5만원",
+                "laborPrice": "14만원",
+                "paintingPrice": "15만원"
+              },
+              "isUnRepairedCase": false
+            }
+          },
+          {
+            "title": "정비/수리 이력",
+            "sub": "주행거리 18,218km",
+            "layerData": {
+              "content": [
+                {
+                  "name": "입고일자",
+                  "value": "2025년 03월 31일"
+                },
+                {
+                  "name": "완료일자",
+                  "value": "2025년 03월 31일"
+                },
+                {
+                  "name": "정비업체",
+                  "value": "(주)주승서울송파오토디자인"
+                },
+                {
+                  "name": "정비업체 주소",
+                  "value": "서울특별시 송파구 삼전동"
+                },
+                {
+                  "name": "주행거리",
+                  "value": "18,218km"
+                }
+              ],
+              "historyList": [
+                "프론트도어(좌/우)",
+                "전·후펜더(좌/우)",
+                "리어범퍼(후면범퍼)",
+                "컴비네이션램프(후미등)(좌/우)",
+                "리어도어(좌/우)"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "25년 09월",
+        "contents": [
+          {
+            "title": "내차 피해 발생 후 보험 처리",
+            "sub": "미수선 처리",
+            "layerData": {
+              "flag": "USE_MY_INSURANCE",
+              "content": [
+                {
+                  "name": "발생일자",
+                  "value": "2025년 09월 12일"
+                },
+                {
+                  "name": "처리유형",
+                  "value": "내차 피해"
+                },
+                {
+                  "name": "총 수리비",
+                  "value": "미수선 처리"
+                }
+              ],
+              "tableData": {
+                "partPrice": "-",
+                "laborPrice": "-",
+                "paintingPrice": "-"
+              },
+              "isUnRepairedCase": true
+            }
+          },
+          {
+            "title": "타차 가해 발생 후 보험 처리",
+            "sub": "미수선 처리",
+            "layerData": {
+              "flag": "PROPERTY_DAMAGE",
+              "content": [
+                {
+                  "name": "발생일자",
+                  "value": "2025년 09월 12일"
+                },
+                {
+                  "name": "처리유형",
+                  "value": "타차 가해"
+                },
+                {
+                  "name": "총 수리비",
+                  "value": "미수선 처리"
+                }
+              ],
+              "tableData": {
+                "partPrice": "-",
+                "laborPrice": "-",
+                "paintingPrice": "-"
+              },
+              "isUnRepairedCase": true
+            }
+          },
+          {
+            "title": "내차 피해 발생 후 보험 처리",
+            "sub": "미수선 처리",
+            "layerData": {
+              "flag": "USE_MY_INSURANCE",
+              "content": [
+                {
+                  "name": "발생일자",
+                  "value": "2025년 09월 17일"
+                },
+                {
+                  "name": "처리유형",
+                  "value": "내차 피해"
+                },
+                {
+                  "name": "총 수리비",
+                  "value": "미수선 처리"
+                }
+              ],
+              "tableData": {
+                "partPrice": "-",
+                "laborPrice": "-",
+                "paintingPrice": "-"
+              },
+              "isUnRepairedCase": true
+            }
+          },
+          {
+            "title": "정비/수리 이력",
+            "sub": "주행거리 22,831km",
+            "layerData": {
+              "content": [
+                {
+                  "name": "입고일자",
+                  "value": "2025년 09월 12일"
+                },
+                {
+                  "name": "완료일자",
+                  "value": "2025년 09월 17일"
+                },
+                {
+                  "name": "정비업체",
+                  "value": "(주)호평1급자동차공업사"
+                },
+                {
+                  "name": "정비업체 주소",
+                  "value": "정보없음"
+                },
+                {
+                  "name": "주행거리",
+                  "value": "22,831km"
+                }
+              ],
+              "historyList": [
+                "전·후펜더(좌/우)",
+                "에어컨컨덴서",
+                "후드(본넷)",
+                "프론트범퍼(전면범퍼)",
+                "사이드미러(좌/우)",
+                "휠하우스(좌/우)",
+                "프론트도어(좌/우)",
+                "라디에이터",
+                "전·후패널",
+                "헤드램프(전조등)(좌/우)"
+              ]
+            }
+          },
+          {
+            "title": "정비/수리 이력",
+            "sub": "주행거리 22,868km",
+            "layerData": {
+              "content": [
+                {
+                  "name": "입고일자",
+                  "value": "2025년 09월 18일"
+                },
+                {
+                  "name": "완료일자",
+                  "value": "2025년 09월 23일"
+                },
+                {
+                  "name": "정비업체",
+                  "value": "J오토존"
+                },
+                {
+                  "name": "정비업체 주소",
+                  "value": "정보없음"
+                },
+                {
+                  "name": "주행거리",
+                  "value": "22,868km"
+                }
+              ],
+              "historyList": [
+                "전·후펜더(좌/우)",
+                "리어범퍼(후면범퍼)",
+                "리어도어(좌/우)"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "date": "25년 10월",
+        "contents": [
+          {
+            "title": "소유자변경",
+            "sub": "매매업자거래이전\n주행거리 22,926km",
+            "layerData": {
+              "flag": "DEALER",
+              "content": [
+                {
+                  "name": "변경일자",
+                  "value": "2025년 10월 13일"
+                },
+                {
+                  "name": "변경시 주행거리",
+                  "value": "22,926km"
+                },
+                {
+                  "name": "거래유형",
+                  "value": "매매업자 거래이전"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "insurance": [
+      {
+        "date": "24년 03월",
+        "contents": [
+          {
+            "type": "insurance",
+            "name": "보험처리 (내차피해)",
+            "insurance": {
+              "date": "2024년 03월 30일",
+              "partPrice": "30만원",
+              "laborPrice": "17만원",
+              "paintingPrice": "27만원",
+              "detailList": null
+            }
+          }
+        ]
+      },
+      {
+        "date": "24년 04월",
+        "contents": [
+          {
+            "type": "repair",
+            "name": "일반 정비",
+            "repair": [
+              "백도어"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "24년 06월",
+        "contents": [
+          {
+            "type": "insurance",
+            "name": "보험처리 (내차피해)",
+            "insurance": {
+              "date": "2024년 06월 21일",
+              "partPrice": "23만원",
+              "laborPrice": "11만원",
+              "paintingPrice": "59만원",
+              "detailList": null
+            }
+          },
+          {
+            "type": "insurance",
+            "name": "보험처리 (내차피해)",
+            "insurance": {
+              "date": "2024년 06월 21일",
+              "partPrice": "41만원",
+              "laborPrice": "28만원",
+              "paintingPrice": "31만원",
+              "detailList": null
+            }
+          }
+        ]
+      },
+      {
+        "date": "24년 09월",
+        "contents": [
+          {
+            "type": "insurance",
+            "name": "보험처리 (타차가해)",
+            "insurance": {
+              "date": "2024년 09월 26일",
+              "partPrice": "255만원",
+              "laborPrice": "52만원",
+              "paintingPrice": "102만원",
+              "detailList": null
+            }
+          }
+        ]
+      },
+      {
+        "date": "25년 03월",
+        "contents": [
+          {
+            "type": "insurance",
+            "name": "보험처리 (내차피해)",
+            "insurance": {
+              "date": "2025년 03월 31일",
+              "partPrice": "38만원",
+              "laborPrice": "57만원",
+              "paintingPrice": "82만원",
+              "detailList": [
+                {
+                  "name": "판금",
+                  "value": [
+                    "리어쿼터패널(연료주입구측,리어펜더,아우터)(좌)",
+                    "프런트도어(좌)"
+                  ]
+                },
+                {
+                  "name": "교환",
+                  "value": [
+                    "프런트도어벨트몰딩(눈썹몰딩)(좌)",
+                    "휠(리어)(좌)",
+                    "리어TPMS센서(좌)",
+                    "리어범퍼어셈블리",
+                    "리어도어(좌)"
+                  ]
+                },
+                {
+                  "name": "탈착",
+                  "value": [
+                    "리어도어글래스(좌)",
+                    "리어컴비네이션램프(우)",
+                    "프런트도어트림(좌)",
+                    "연료필러도어",
+                    "사이드미러(좌)",
+                    "리어컴비네이션램프(좌)",
+                    "타이어및휠(리어)(좌)",
+                    "후방감지센서"
+                  ]
+                },
+                {
+                  "name": "조정",
+                  "value": [
+                    "휠얼라인먼트"
+                  ]
+                },
+                {
+                  "name": "도장",
+                  "value": [
+                    "리어범퍼",
+                    "리어도어(좌)",
+                    "리어펜더(좌) 표면보수",
+                    "프런트도어(좌) 표면보수"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "insurance",
+            "name": "보험처리 (타차가해)",
+            "insurance": {
+              "date": "2025년 03월 31일",
+              "partPrice": "5만원",
+              "laborPrice": "14만원",
+              "paintingPrice": "15만원",
+              "detailList": null
+            }
+          },
+          {
+            "type": "repair",
+            "name": "일반 정비",
+            "repair": [
+              "프론트도어(좌/우)",
+              "전·후펜더(좌/우)",
+              "리어범퍼(후면범퍼)",
+              "컴비네이션램프(후미등)(좌/우)",
+              "리어도어(좌/우)"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "25년 09월",
+        "contents": [
+          {
+            "type": "insurance",
+            "name": "보험처리 (내차피해)",
+            "insurance": {
+              "date": "2025년 09월 12일",
+              "partPrice": "-",
+              "laborPrice": "-",
+              "paintingPrice": "-",
+              "detailList": null
+            }
+          },
+          {
+            "type": "insurance",
+            "name": "보험처리 (타차가해)",
+            "insurance": {
+              "date": "2025년 09월 12일",
+              "partPrice": "-",
+              "laborPrice": "-",
+              "paintingPrice": "-",
+              "detailList": null
+            }
+          },
+          {
+            "type": "insurance",
+            "name": "보험처리 (내차피해)",
+            "insurance": {
+              "date": "2025년 09월 17일",
+              "partPrice": "-",
+              "laborPrice": "-",
+              "paintingPrice": "-",
+              "detailList": null
+            }
+          },
+          {
+            "type": "repair",
+            "name": "일반 정비",
+            "repair": [
+              "전·후펜더(좌/우)",
+              "에어컨컨덴서",
+              "후드(본넷)",
+              "프론트범퍼(전면범퍼)",
+              "사이드미러(좌/우)",
+              "휠하우스(좌/우)",
+              "프론트도어(좌/우)",
+              "라디에이터",
+              "전·후패널",
+              "헤드램프(전조등)(좌/우)"
+            ]
+          },
+          {
+            "type": "repair",
+            "name": "일반 정비",
+            "repair": [
+              "전·후펜더(좌/우)",
+              "리어범퍼(후면범퍼)",
+              "리어도어(좌/우)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "inspection": {
+    "inspector": "주식회사 팀모터스 이환택 (인)",
+    "notifier": "티에이치모터스 김성호 (인)",
+    "inspectionDate": "2025년 10월 02일",
+    "tables": [
+      [
+        {
+          "label": "차명",
+          "value": [
+            "더 뉴 기아 레이 시그니처",
+            "2024년"
+          ]
+        },
+        {
+          "label": "차량번호",
+          "value": [
+            "102오3709",
+            "2023년 12월 08일 ~ 2027년 12월 07일"
+          ]
+        },
+        {
+          "label": "최초등록일",
+          "value": [
+            "2023년 12월 08일",
+            "오토"
+          ]
+        },
+        {
+          "label": "사용연료",
+          "value": [
+            "가솔린",
+            "KNACH811BRT380104"
+          ]
+        },
+        {
+          "label": "보증유형",
+          "value": [
+            "보험사보증",
+            "G3LA"
+          ]
+        },
+        {
+          "label": "가격산정 기준가격",
+          "value": [
+            "-"
+          ]
+        }
+      ],
+      [
+        {
+          "label": "주행거리 계기상태",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "주행거리",
+          "value": [
+            "많음보통적음",
+            "22,926km"
+          ]
+        },
+        {
+          "label": "차대번호 표기",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "배출가스",
+          "value": [
+            "Selected: 일산화탄소, 탄화수소",
+            "0.01%3ppm"
+          ]
+        },
+        {
+          "label": "튜닝",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "특별이력",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "용도변경",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "색상",
+          "value": [
+            "무채색유채색"
+          ]
+        },
+        {
+          "label": "주요옵션",
+          "value": [
+            "없음있음"
+          ]
+        },
+        {
+          "label": "리콜대상",
+          "value": [
+            "Selected: 해당없음"
+          ]
+        }
+      ],
+      [
+        {
+          "label": "사고이력자세히보기",
+          "value": [
+            "Selected: 있음"
+          ]
+        },
+        {
+          "label": "단순수리자세히보기",
+          "value": [
+            "Selected: 있음"
+          ]
+        }
+      ],
+      [
+        {
+          "label": "자기진단",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "변속기",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "원동기",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "오일누유",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "실린더 헤드/개스킷",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "실린더 블록/오일팬",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "오일유량",
+          "value": [
+            "Selected: 적정"
+          ]
+        },
+        {
+          "label": "냉각수누수",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "워터펌프",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "라디에이터",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "냉각수 수량",
+          "value": [
+            "Selected: 적정"
+          ]
+        },
+        {
+          "label": "변속기",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "오일유량 및 상태",
+          "value": [
+            "적정부족과다"
+          ]
+        },
+        {
+          "label": "작동상태(공회전)",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "동력전달",
+          "value": [
+            "양호불량"
+          ]
+        },
+        {
+          "label": "등속조인트",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "추진축 및 베어링",
+          "value": [
+            "양호불량"
+          ]
+        },
+        {
+          "label": "디퍼렌셜 기어",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "조향",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "작동상태",
+          "value": [
+            "양호불량"
+          ]
+        },
+        {
+          "label": "스티어링 기어(MDPS포함)",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "스티어링조인트",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "파워고압호스",
+          "value": [
+            "양호불량"
+          ]
+        },
+        {
+          "label": "타이로드엔드 및볼 조인트",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "제동",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "브레이크 오일 누유",
+          "value": [
+            "Selected: 없음"
+          ]
+        },
+        {
+          "label": "배력장치 상태",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "전기",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "시동 모터",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "와이퍼 모터 기능",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "실내송풍 모터",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "라디에이터 팬 모터",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "윈도우 모터",
+          "value": [
+            "Selected: 양호"
+          ]
+        },
+        {
+          "label": "연료",
+          "value": [
+            "Selected: 없음"
+          ]
+        }
+      ],
+      [
+        {
+          "label": "특기사항 및점검자의 의견",
+          "value": [
+            "운)멤버손상, 조)휀다조정, 비금속 또는 탈부착 가능한 부품은 점검사항에서 제외되며 중고차 특성상 부분적인 판금도색은 있을 수 있습니다.♣ 성능보험료 납부계좌 : MG새마을금고 9002-1994-5215-3 예금주 : 주식회사팀모터스 《성능보험 KB손해보험 접수처 : 1533-2729》 ♣"
+          ]
+        }
+      ]
+    ],
+    "inspectionMileage": "22,926km",
+    "flood": false,
+    "summaryStates": [
+      "양호",
+      "양호",
+      "일산화탄소",
+      "탄화수소",
+      "없음",
+      "없음",
+      "없음",
+      "해당없음",
+      "있음",
+      "있음",
+      "양호",
+      "양호",
+      "양호",
+      "없음",
+      "없음",
+      "없음",
+      "적정",
+      "없음",
+      "없음",
+      "없음",
+      "적정",
+      "없음",
+      "양호",
+      "양호",
+      "양호",
+      "없음",
+      "양호",
+      "양호",
+      "양호",
+      "없음",
+      "없음",
+      "양호",
+      "양호",
+      "양호",
+      "양호",
+      "양호",
+      "양호",
+      "양호",
+      "없음"
+    ],
+    "repairs": []
+  }
+}

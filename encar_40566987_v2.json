@@ -1,0 +1,525 @@
+{
+  "car_id": "40566987",
+  "detail": {
+    "title": "EV6   롱레인지 4WD 어스 경기 중고차 : 엔카 - 드림카 플랫폼 엔카"
+  },
+  "options": {
+    "raw_html_preview": "<!doctype html><html lang=\"ko\"><head><meta charset=\"utf-8\"/><script src=\"/assets/js/common/browser.js?v=240719\"></script><meta name=\"naver-site-verification\" content=\"c9898534f00c67888528c4d83f8316d5ca7d22e0\"/><meta name=\"google-site-verification\" content=\"k-XSUZ77xZ_-SZbScyPs2ahKnh-FPiib6Ks4Qoll-Q0\"/><meta name=\"facebook-domain-verification\" content=\"2xnfhiu5wheuiglzcp22q1c2gjsbpf\"/><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><meta name=\"viewport\" content=\"user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1,width=device-width\"/><link rel=\"manifest\" href=\"/manifest.json\"/><title data-react-helmet=\"true\">옵션정보 : 엔카 - 드림카 플랫폼 엔카</title><script>var IP_ADDRESS_INFO=\"211.194.228.61\"</script><script>!function(e,t,a,n){e[n]=e[n]||[],e[n].push({\"gtm.start\":(new Date).getTime(),event:\"gtm.js\"});var g=t.getElementsByTagName(a)[0],m=t.createElement(a);m.async=!0,m.src=\"https://www.googletagmanager.com/gtm.js?v=20220905&id=GTM-WVBT8RH\",g.parentNode.insertBefore(m,g)}(window,document,\"script\",\"dataLayer\")</script><script defer=\"defer\" src=\"/static/js/main.d35ec9ba.js\"></script><link href=\"/static/css/main.3ba40644.css\" rel=\"stylesheet\"><meta data-react-helmet=\"true\" property=\"og:title\" content=\"옵션정보 : 엔카 - 드림카 플랫폼 엔카\"/><meta data-react-helmet=\"true\" name=\"description\" content=\"나의 드림카 플랫폼 엔카. 내 차, 판매부터 구매까지. 중고차는 엔카믿고 함께해요.\"/><meta data-react-helmet=\"true\" property=\"og:description\" content=\"나의 드림카 플랫폼 엔카. 내 차, 판매부터 구매까지. 중고차는 엔카믿고 함께해요.\"/><meta data-react-helmet=\"true\" name=\"viewport\" content=\"user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1,width=device-width\"/><meta data-react-helmet=\"true\" name=\"theme-color\" content=\"#ffffff\"/><meta data-react-helmet=\"true\" property=\"og:image\" content=\"https://fem.encar.com/assets/images/common/brand_logo_400x400_v2.jpg\"/><meta data-react-helmet=\"true\" property=\"og:site_name\" content=\"엔카\"/><meta data-react-helmet=\"true\" property=\"og:locale\" content=\"ko_KR\"/></head><body><script>enLowBrowserRedirect()</script><div id=\"wrap\"></div><div id=\"page\"></div><div id=\"modal\"></div><div id=\"portal\"></div></body></html>",
+    "all_classes": []
+  },
+  "inspection": null,
+  "insurance": {
+    "carId": "40566987",
+    "uiData": {
+      "total": "총 10건",
+      "intro": {
+        "carNum": "07라1002",
+        "carImgUrl": "/carpicture05/pic4055/40551816_001.jpg",
+        "manufacturer": "기아",
+        "carModel": "EV6",
+        "carGrade": "롱레인지 4WD",
+        "carYearMonth": "2022/04 (22년형)",
+        "mileage": "38,182km",
+        "userId": "kw9936",
+        "advertisementStatus": "ADVERTISE"
+      },
+      "summary": "용도 변경 이력이 없는 차량이네요!",
+      "timeline": [
+        {
+          "date": "22년 04월",
+          "contents": [
+            {
+              "title": "신차 출고(개인 명의)",
+              "sub": "서울특별시 서초구\n신차 출고가 정보없음",
+              "layerData": {
+                "flag": "INDIVIDUAL",
+                "content": [
+                  {
+                    "name": "제작국가",
+                    "value": "정보없음"
+                  },
+                  {
+                    "name": "제작일시",
+                    "value": "정보없음"
+                  },
+                  {
+                    "name": "최초등록일",
+                    "value": "정보없음"
+                  },
+                  {
+                    "name": "신차 정가",
+                    "value": "정보없음"
+                  },
+                  {
+                    "name": "신차 출고가",
+                    "value": "정보없음"
+                  },
+                  {
+                    "name": "최초 구매자",
+                    "value": "정보없음"
+                  },
+                  {
+                    "name": "구매 시 주소",
+                    "value": "서울특별시 서초구"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "date": "22년 05월",
+          "contents": [
+            {
+              "title": "[동력전달장치 기타]\n리콜 대상에 포함",
+              "sub": "리콜완료",
+              "layerData": {
+                "flag": "리콜완료",
+                "content": [
+                  {
+                    "name": "리콜 게시일자",
+                    "value": "2022년 05월 19일"
+                  },
+                  {
+                    "name": "대상",
+                    "value": "(2021년 07월 12일 ~ 2022년 05월 03일) 사이의 제작 차량"
+                  },
+                  {
+                    "name": "결함내용",
+                    "value": "<p>주차 중 주차위치(P단) 확인 신호에 순간적 오류 발생 시 일시적 주차 해제 가능성이 있으며, 이런 경우 경사로 주차 중 차량 전/후방 밀림으로 안전에 지장을 줄 수 있는 가능성에 따른 리콜&nbsp;</p>"
+                  },
+                  {
+                    "name": "대상장치",
+                    "value": "동력전달장치 기타"
+                  },
+                  {
+                    "name": "시정방법",
+                    "value": "SCU 로직 업그레이드&nbsp;"
+                  },
+                  {
+                    "name": "시정기간",
+                    "value": "2022년 05월 19일 부터"
+                  },
+                  {
+                    "name": "문의처",
+                    "value": "기아자동차 대표번호 080-200-2000"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "date": "22년 07월",
+          "contents": [
+            {
+              "title": "내차 피해 발생 후 보험 처리",
+              "sub": "총 61만원",
+              "layerData": {
+                "flag": "USE_OTHER_INSURANCE",
+                "content": [
+                  {
+                    "name": "발생일자",
+                    "value": "2022년 07월 15일"
+                  },
+                  {
+                    "name": "처리유형",
+                    "value": "내차 피해"
+                  },
+                  {
+                    "name": "총 수리비",
+                    "value": "61만원"
+                  }
+                ],
+                "tableData": {
+                  "partPrice": "10만원",
+                  "laborPrice": "23만원",
+                  "paintingPrice": "28만원"
+                },
+                "isUnRepairedCase": false
+              }
+            }
+          ]
+        },
+        {
+          "date": "22년 09월",
+          "contents": [
+            {
+              "title": "타차 가해 발생 후 보험 처리",
+              "sub": "총 138만원",
+              "layerData": {
+                "flag": "PROPERTY_DAMAGE",
+                "content": [
+                  {
+                    "name": "발생일자",
+                    "value": "2022년 09월 25일"
+                  },
+                  {
+                    "name": "처리유형",
+                    "value": "타차 가해"
+                  },
+                  {
+                    "name": "총 수리비",
+                    "value": "138만원"
+                  }
+                ],
+                "tableData": {
+                  "partPrice": "45만원",
+                  "laborPrice": "25만원",
+                  "paintingPrice": "67만원"
+                },
+                "isUnRepairedCase": false
+              }
+            }
+          ]
+        },
+        {
+          "date": "23년 12월",
+          "contents": [
+            {
+              "title": "내차 피해 발생 후 보험 처리",
+              "sub": "총 85만원",
+              "layerData": {
+                "flag": "USE_MY_INSURANCE",
+                "content": [
+                  {
+                    "name": "발생일자",
+                    "value": "2023년 12월 22일"
+                  },
+                  {
+                    "name": "처리유형",
+                    "value": "내차 피해"
+                  },
+                  {
+                    "name": "총 수리비",
+                    "value": "85만원"
+                  }
+                ],
+                "tableData": {
+                  "partPrice": "13만원",
+                  "laborPrice": "18만원",
+                  "paintingPrice": "52만원"
+                },
+                "isUnRepairedCase": false
+              }
+            }
+          ]
+        },
+        {
+          "date": "24년 02월",
+          "contents": [
+            {
+              "title": "변경등록",
+              "sub": "변경등록\n서울특별시 서초구",
+              "layerData": {
+                "content": [
+                  {
+                    "name": "변경일자",
+                    "value": "2024년 02월"
+                  },
+                  {
+                    "name": "변경 후 주소지",
+                    "value": "서울특별시 서초구"
+                  },
+                  {
+                    "name": "변경구분",
+                    "value": "변경등록"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "date": "24년 03월",
+          "contents": [
+            {
+              "title": "[전기장치 기타]\n리콜 대상에 포함",
+              "sub": "리콜완료",
+              "layerData": {
+                "flag": "리콜완료",
+                "content": [
+                  {
+                    "name": "리콜 게시일자",
+                    "value": "2024년 03월 18일"
+                  },
+                  {
+                    "name": "대상",
+                    "value": "(2021년 07월 06일 ~ 2024년 03월 04일) 사이의 제작 차량"
+                  },
+                  {
+                    "name": "결함내용",
+                    "value": "<p>통합충전제어장치(ICCU)의 소프트웨어 설계 미흡으로 저전압 배터리가 충전 불가한 상황이 발생하여 주행 중 단계적 차량속도 제한 및 지속 주행 시 차량이 멈출 수 있는 가능성에 따른 리콜&nbsp;</p>"
+                  },
+                  {
+                    "name": "대상장치",
+                    "value": "전기장치 기타"
+                  },
+                  {
+                    "name": "시정방법",
+                    "value": "<p>통합충전제어장치 소프트웨어 업데이트&nbsp;</p><p>(점검 후 특정 고장코드 진단 시 해당부품 교환)</p>"
+                  },
+                  {
+                    "name": "시정기간",
+                    "value": "2024년 03월 18일 부터"
+                  },
+                  {
+                    "name": "문의처",
+                    "value": "기아자동차 대표번호 080-200-2000"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "date": "24년 08월",
+          "contents": [
+            {
+              "title": "내차 피해 발생 후 보험 처리",
+              "sub": "총 55만원",
+              "layerData": {
+                "flag": "USE_MY_INSURANCE",
+                "content": [
+                  {
+                    "name": "발생일자",
+                    "value": "2024년 08월 18일"
+                  },
+                  {
+                    "name": "처리유형",
+                    "value": "내차 피해"
+                  },
+                  {
+                    "name": "총 수리비",
+                    "value": "55만원"
+                  }
+                ],
+                "tableData": {
+                  "partPrice": "7만원",
+                  "laborPrice": "15만원",
+                  "paintingPrice": "32만원"
+                },
+                "isUnRepairedCase": false
+              }
+            }
+          ]
+        },
+        {
+          "date": "24년 12월",
+          "contents": [
+            {
+              "title": "[전기장치 기타]\n리콜 대상에 포함",
+              "sub": "리콜완료",
+              "layerData": {
+                "flag": "리콜완료",
+                "content": [
+                  {
+                    "name": "리콜 게시일자",
+                    "value": "2024년 12월 09일"
+                  },
+                  {
+                    "name": "대상",
+                    "value": "(2021년 07월 12일 ~ 2024년 03월 07일) 사이의 제작 차량"
+                  },
+                  {
+                    "name": "결함내용",
+                    "value": "<p>통합충전제어장치(ICCU) 리콜 소프트웨어 로직 미흡으로 저전압 배터리가 충전 불가한 상황이 발생하여 주행 중 단계적 차량속도 제한 및 지속 주행 시 차량이 멈출 수 있는 가능성에 따른 리콜&nbsp;</p><p><br></p><p>&lt;이번 리콜은 '24.3월 실시한 통합충전제어장치(ICCU) 리콜 소프트웨어의 추가 강건화 사양으로, 이미 통합충전 제어장치를 교환했거나 업데이트 조치를 받으셨더라도 추가 업데이트 조치를 받으시기 바랍니다.&gt;</p>"
+                  },
+                  {
+                    "name": "대상장치",
+                    "value": "전기장치 기타"
+                  },
+                  {
+                    "name": "시정방법",
+                    "value": "<p>통합충전제어장치 소프트웨어 업데이트</p><p>(점검 후 특정 고장코드 진단 시 해당부품 교환)</p>"
+                  },
+                  {
+                    "name": "시정기간",
+                    "value": "2024년 12월 09일 부터"
+                  },
+                  {
+                    "name": "문의처",
+                    "value": "기아자동차 대표번호 080-200-2000"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "date": "25년 09월",
+          "contents": [
+            {
+              "title": "소유자변경",
+              "sub": "매매업자거래이전\n주행거리 38,178km",
+              "layerData": {
+                "flag": "DEALER",
+                "content": [
+                  {
+                    "name": "변경일자",
+                    "value": "2025년 09월 15일"
+                  },
+                  {
+                    "name": "변경시 주행거리",
+                    "value": "38,178km"
+                  },
+                  {
+                    "name": "거래유형",
+                    "value": "매매업자 거래이전"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "item": {
+        "release": {
+          "date": "정보없음",
+          "nation": "정보없음",
+          "use": "정보없음",
+          "fixedPrice": "정보없음",
+          "storePrice": "정보없음",
+          "fuel": "정보없음",
+          "cityConsumption": "정보없음",
+          "expresswayConsumption": "정보없음"
+        },
+        "drive": {
+          "contents": [
+            {
+              "period": "정보없음 ~ 25년 09월",
+              "location": "서울특별시 서초구",
+              "user": "",
+              "company": false,
+              "mileage": "38,178km"
+            },
+            {
+              "period": "25년 09월 ~",
+              "location": "경기도 수원시",
+              "user": null,
+              "company": true,
+              "mileage": "운행중"
+            }
+          ],
+          "caution": {
+            "rent": false,
+            "commercial": false,
+            "public": false,
+            "theft": false,
+            "owner": false
+          }
+        },
+        "insurance": [
+          {
+            "date": "22년 07월",
+            "contents": [
+              {
+                "type": "insurance",
+                "name": "보험처리 (내차피해)",
+                "insurance": {
+                  "date": "2022년 07월 15일",
+                  "partPrice": "10만원",
+                  "laborPrice": "23만원",
+                  "paintingPrice": "28만원",
+                  "detailList": [
+                    {
+                      "name": "교환",
+                      "value": [
+                        "리어범퍼사이드마운팅브라켓(리어펜더부착)(좌)",
+                        "리어범퍼사이드마운팅브라켓(리어펜더부착)(우)"
+                      ]
+                    },
+                    {
+                      "name": "탈착",
+                      "value": [
+                        "리어컴비네이션램프(좌)",
+                        "리어컴비네이션램프(우)",
+                        "리어범퍼어셈블리",
+                        "리어범퍼언더커버",
+                        "후방감지센서"
+                      ]
+                    },
+                    {
+                      "name": "도장",
+                      "value": [
+                        "리어범퍼커버(어퍼)(좌) 표면보수",
+                        "리어범퍼커버(어퍼)(우) 표면보수"
+                      ]
+                    },
+                    {
+                      "name": "수리",
+                      "value": [
+                        "리어범퍼어셈블리"
+                      ]
+                    },
+                    {
+                      "name": "오버홀",
+                      "value": [
+                        "리어범퍼어셈블리"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "date": "22년 09월",
+            "contents": [
+              {
+                "type": "insurance",
+                "name": "보험처리 (타차가해)",
+                "insurance": {
+                  "date": "2022년 09월 25일",
+                  "partPrice": "45만원",
+                  "laborPrice": "25만원",
+                  "paintingPrice": "67만원",
+                  "detailList": null
+                }
+              }
+            ]
+          },
+          {
+            "date": "23년 12월",
+            "contents": [
+              {
+                "type": "insurance",
+                "name": "보험처리 (내차피해)",
+                "insurance": {
+                  "date": "2023년 12월 22일",
+                  "partPrice": "13만원",
+                  "laborPrice": "18만원",
+                  "paintingPrice": "52만원",
+                  "detailList": null
+                }
+              }
+            ]
+          },
+          {
+            "date": "24년 08월",
+            "contents": [
+              {
+                "type": "insurance",
+                "name": "보험처리 (내차피해)",
+                "insurance": {
+                  "date": "2024년 08월 18일",
+                  "partPrice": "7만원",
+                  "laborPrice": "15만원",
+                  "paintingPrice": "32만원",
+                  "detailList": null
+                }
+              }
+            ]
+          }
+        ],
+        "caution": {},
+        "estimate": null
+      },
+      "enlogData": {
+        "detail": "new_release_personal,recall,damage_mycar,damage_othercar,change_registration,change_owners",
+        "text": "no_change"
+      }
+    },
+    "isPassed": true
+  }
+}

@@ -1,0 +1,2611 @@
+{
+  "analyzed_at": "2026-01-18T16:35:16.712588",
+  "car_id": "41294903",
+  "detail_page": {
+    "total_requests": 107,
+    "api_calls_count": 28,
+    "api_calls": [
+      {
+        "timestamp": "2026-01-18T16:35:04.606561",
+        "method": "GET",
+        "url": "https://api.encar.com/v1/readside/vehicles/car/41294903/options/choice",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json;charset=UTF-8",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "via": "1.1 0a4b04fd8320fa2656dd71a777c24170.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "*",
+          "x-cache": "Miss from cloudfront",
+          "x-amz-cf-id": "Ok9-P_hgwFAibl5DeAePn2-FUTQYg7IoOf1SOR6cHtA1d5dOYLgslg==",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "server": "nginx/1.22.1",
+          "x-amz-cf-pop": "ICN80-P1"
+        },
+        "body_preview": "[{'optionCd': '10001', 'optionName': '스노우 화이트 펄', 'price': 8, 'description': None}, {'optionCd': '10002', 'optionName': '와이드 파노라마 선루프(LED 룸램프 포함)', 'price': 115, 'description': None}, {'optionCd': '10003', 'optionName': '3열 시트 (7인승) + 리어에어컨 (3열) + 2열 시트리모트 폴딩 + 소화기 + USB 충전단자', 'price': 65, 'description': None}, {'optionCd': '10004', 'optionName': '스타일 UP', 'price': 95, 'description': 'FULL LED 헤드램프, LED 포그램프, 19인치 크롬 스퍼터링 알로이 휠 & 타이어\\n※ 프레스티지, 노블레스 기본적용 타이어 & 휠 차이로 선택품목 가격이 상이함'}, {'optionCd': ",
+        "body_keys": null
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.606798",
+        "method": "POST",
+        "url": "https://api.encar.com/v1/readside/nonstandard/indicator/advertisement",
+        "status": 200,
+        "status_text": "",
+        "content_type": "",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "via": "1.1 0a4b04fd8320fa2656dd71a777c24170.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "*",
+          "x-cache": "Miss from cloudfront",
+          "content-length": "0",
+          "x-amz-cf-id": "J9-VKgUOqOZLfZdMCLnjBkmVwbgPLB4LXhgnvd8pExbuzgYgTL45EA==",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "x-amz-cf-pop": "ICN80-P1",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "server": "nginx/1.22.1"
+        },
+        "body_preview": null,
+        "body_keys": null,
+        "post_data": "{\"advType\":\"\",\"channel\":\"WWW\",\"fromPage\":\"etc\",\"id\":\"\",\"ip\":\"211.194.228.61\",\"pcId\":\"\",\"vehicleId\":41294903,\"vehicleType\":\"NATIVE_CAR\"}",
+        "post_data_json": {
+          "advType": "",
+          "channel": "WWW",
+          "fromPage": "etc",
+          "id": "",
+          "ip": "211.194.228.61",
+          "pcId": "",
+          "vehicleId": 41294903,
+          "vehicleType": "NATIVE_CAR"
+        }
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.607287",
+        "method": "GET",
+        "url": "https://api.encar.com/v1/readside/clean-encar/vehicle/41294903",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json;charset=UTF-8",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "via": "1.1 0a4b04fd8320fa2656dd71a777c24170.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "*",
+          "x-cache": "Miss from cloudfront",
+          "x-amz-cf-id": "lriVCQtD5uRab5bAAngHUkPfYQaH61y1S9G-Q1_WZ1p8ZIUnI9XiRg==",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "server": "nginx/1.22.1",
+          "x-amz-cf-pop": "ICN80-P1"
+        },
+        "body_preview": {
+          "vehicleId": 41294903,
+          "cleaned": true
+        },
+        "body_keys": [
+          "vehicleId",
+          "cleaned"
+        ]
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.607713",
+        "method": "PUT",
+        "url": "https://api.encar.com/legacy/usedcar/sale/car/viewcount/41294903",
+        "status": 201,
+        "status_text": "",
+        "content_type": "",
+        "response_headers": {
+          "access-control-max-age": "3600",
+          "access-control-allow-credentials": "true",
+          "access-control-allow-methods": "POST, GET, PUT, OPTIONS, DELETE, PATCH",
+          "via": "1.1 0a4b04fd8320fa2656dd71a777c24170.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "*",
+          "x-cache": "Miss from cloudfront",
+          "content-length": "0",
+          "x-amz-cf-id": "ZeKn2mQLL8RaolMWmD9qA_iLsqwupHm7Yq4QC5x4I53I9NnSxkAv7g==",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "x-amz-cf-pop": "ICN80-P1",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "server": "nginx",
+          "access-control-allow-headers": "origin, x-requested-with, accept, content-type, Authorization"
+        },
+        "body_preview": null,
+        "body_keys": null
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.620691",
+        "method": "GET",
+        "url": "https://api.encar.com/v1/readside/user/tjqz02",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json;charset=UTF-8",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "via": "1.1 0a4b04fd8320fa2656dd71a777c24170.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "*",
+          "x-cache": "Miss from cloudfront",
+          "x-amz-cf-id": "D9W1zjZ6KFnR93cM64qUiHPOfVJzxillNILtlSLSIA9lXBrBlcG5cA==",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "server": "nginx/1.22.1",
+          "x-amz-cf-pop": "ICN80-P1"
+        },
+        "body_preview": {
+          "userId": "tjqz02",
+          "userType": "DEALER",
+          "userName": "이관섭",
+          "nickname": null,
+          "joinedDatetime": "2020-11-10T17:52:21",
+          "latestModifiedDatetime": "2025-08-18T19:00:26",
+          "companyList": [
+            {
+              "companyType": "FIRM",
+              "companyName": "주식회사 시우자동차2",
+              "brn": "830-81-02581",
+              "associationCd": 27,
+              "associationName": null,
+              "associationPhoneNumber": null,
+              "certificatedEmployeeNumber": "im2400010",
+              "address": {
+                "zipcode": "22836 ",
+                "location": null,
+                "sido": "인천",
+                "sigungu": "서구",
+                "eupmyeondong": null,
+                "eupmyeondongEtc": null,
+                "address": "인천 서구 염곡로 52",
+                "buildingCd": "2826011200101500019000001"
+              },
+              "contacts": null,
+              "used": true
+            }
+          ],
+          "userConfig": {
+            "certificateType": "MOBILE",
+            "certification": true,
+            "useRelaxNumber": false,
+            "openSellerInformation": true,
+            "receiveSms": false,
+            "receiveEmail": false,
+            "hasPassword": true,
+            "loanPartner": false,
+            "escrow": false
+          },
+          "userProfile": {
+            "profileImagePath": "/userdata/dealer/photo/tjqz02.jpg",
+            "useProfileImage": true,
+            "useCompanyName": true,
+            "contactableTime": null,
+            "extendWarrantDealerLevel": {
+              "domestic": "NONE",
+              "imported": "NONE"
+            }
+          },
+          "salesStatus": {
+            "currentlyOnSales": 20,
+            "totalSales": 313,
+            "recentYearSales": 172,
+            "extendWarrantSales": {
+              "domestic": 0,
+              "imported": 0
+            }
+          }
+        },
+        "body_keys": [
+          "userId",
+          "userType",
+          "userName",
+          "nickname",
+          "joinedDatetime",
+          "latestModifiedDatetime",
+          "companyList",
+          "userConfig",
+          "userProfile",
+          "salesStatus"
+        ]
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.650916",
+        "method": "GET",
+        "url": "https://api.encar.com/v1/readside/inspection/vehicle/41294903",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json;charset=UTF-8",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "via": "1.1 0a4b04fd8320fa2656dd71a777c24170.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "*",
+          "x-cache": "Miss from cloudfront",
+          "x-amz-cf-id": "uY3ubn_Ehe5mkxdE8RHE0gqu4DJAQ_F_bN32dCvaAc134k9ovi8k2g==",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "server": "nginx/1.22.1",
+          "x-amz-cf-pop": "ICN80-P1"
+        },
+        "body_preview": {
+          "vehicleId": 41294903,
+          "formats": [
+            "TABLE"
+          ],
+          "master": {
+            "supplyNum": "25121910058",
+            "accdient": true,
+            "simpleRepair": true,
+            "registrationDate": "2026-01-07T10:34:18",
+            "detail": {
+              "recordNo": "2025162733",
+              "modelYear": "2017  ",
+              "validityStartDate": "20240120",
+              "validityEndDate": "20260119",
+              "firstRegistrationDate": "20171219",
+              "transmissionType": {
+                "code": "001",
+                "title": "오토"
+              },
+              "vin": "KNAPG81ADJA425096",
+              "guarantyType": {
+                "code": "2",
+                "title": "보험사보증"
+              },
+              "motorType": "D4HA",
+              "boardStateType": {
+                "code": "1",
+                "title": "양호"
+              },
+              "mileage": 173806,
+              "mileageStateType": null,
+              "coout": null,
+              "hcout": null,
+              "smout": "5",
+              "tuning": false,
+              "tuningStateTypes": [],
+              "seriousTypes": [],
+              "usageChangeTypes": [],
+              "colorType": {
+                "code": "1",
+                "title": "무채색"
+              },
+              "paintPartTypes": [],
+              "mainOptionTypes": [],
+              "recall": true,
+              "recallFullFillTypes": [
+                {
+                  "code": "1",
+                  "title": "이행"
+                }
+              ],
+              "comments": null,
+              "issueDate": "20251219",
+              "inspName": "엠파크오토서비스(주)허브 박용민",
+              "noticeName": "주식회사 시우자동차2 ",
+              "carStateType": {
+                "code": "1",
+                "title": "양호"
+              },
+              "engineCheck": "Y",
+              "trnsCheck": "Y",
+              "waterlog": false,
+              "performTester": null,
+              "version": "V200922"
+            }
+          },
+          "price": null,
+          "inners": [
+            {
+              "type": {
+                "code": "S00",
+                "title": "자기진단"
+              },
+              "price": null,
+              "children": [
+                {
+                  "type": {
+                    "code": "s001",
+                    "title": "원동기"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s002",
+                    "title": "변속기"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": {
+                "code": "S01",
+                "title": "원동기"
+              },
+              "price": null,
+              "children": [
+                {
+                  "type": {
+                    "code": "s003",
+                    "title": "작동상태(공회전)"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s0102",
+                    "title": "오일누유"
+                  },
+                  "statusType": null,
+                  "statusItemTypes": [],
+                  "description": null,
+                  "children": [
+                    {
+                      "type": {
+                        "code": "s004",
+                        "title": "실린더 커버(로커암 커버)"
+                      },
+                      "statusType": {
+                        "code": "3",
+                        "title": "없음"
+                      },
+                      "statusItemTypes": [
+                        {
+                          "code": "3",
+                          "title": "없음"
+                        },
+                        {
+                          "code": "6",
+                          "title": "미세누유"
+                        },
+                        {
+                          "code": "7",
+                          "title": "누유"
+                        }
+                      ],
+                      "description": null
+                    },
+                    {
+                      "type": {
+                        "code": "s005",
+                        "title": "실린더 헤드 / 개스킷"
+                      },
+                      "statusType": {
+                        "code": "3",
+                        "title": "없음"
+                      },
+                      "statusItemTypes": [
+                        {
+                          "code": "3",
+                          "title": "없음"
+                        },
+                        {
+                          "code": "6",
+                          "title": "미세누유"
+                        },
+                        {
+                          "code": "7",
+                          "title": "누유"
+                        }
+                      ],
+                      "description": null
+                    },
+                    {
+                      "type": {
+                        "code": "s006",
+                        "title": "실린더 블록 / 오일팬"
+                      },
+                      "statusType": {
+                        "code": "3",
+                        "title": "없음"
+                      },
+                      "statusItemTypes": [
+                        {
+                          "code": "3",
+                          "title": "없음"
+                        },
+                        {
+                          "code": "6",
+                          "title": "미세누유"
+                        },
+                        {
+                          "code": "7",
+                          "title": "누유"
+                        }
+                      ],
+                      "description": null
+                    }
+                  ]
+                },
+                {
+                  "type": {
+                    "code": "s007",
+                    "title": "오일 유량"
+                  },
+                  "statusType": {
+                    "code": "2",
+                    "title": "적정"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "2",
+                      "title": "적정"
+                    },
+                    {
+                      "code": "8",
+                      "title": "부족"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s0104",
+                    "title": "냉각수누수"
+                  },
+                  "statusType": null,
+                  "statusItemTypes": [],
+                  "description": null,
+                  "children": [
+                    {
+                      "type": {
+                        "code": "s008",
+                        "title": "실린더 헤드 / 개스킷"
+                      },
+                      "statusType": {
+                        "code": "3",
+                        "title": "없음"
+                      },
+                      "statusItemTypes": [
+                        {
+                          "code": "3",
+                          "title": "없음"
+                        },
+                        {
+                          "code": "4",
+                          "title": "미세누수"
+                        },
+                        {
+                          "code": "5",
+                          "title": "누수"
+                        }
+                      ],
+                      "description": null
+                    },
+                    {
+                      "type": {
+                        "code": "s009",
+                        "title": "워터펌프"
+                      },
+                      "statusType": {
+                        "code": "3",
+                        "title": "없음"
+                      },
+                      "statusItemTypes": [
+                        {
+                          "code": "3",
+                          "title": "없음"
+                        },
+                        {
+                          "code": "4",
+                          "title": "미세누수"
+                        },
+                        {
+                          "code": "5",
+                          "title": "누수"
+                        }
+                      ],
+                      "description": null
+                    },
+                    {
+                      "type": {
+                        "code": "s010",
+                        "title": "라디에이터"
+                      },
+                      "statusType": {
+                        "code": "3",
+                        "title": "없음"
+                      },
+                      "statusItemTypes": [
+                        {
+                          "code": "3",
+                          "title": "없음"
+                        },
+                        {
+                          "code": "4",
+                          "title": "미세누수"
+                        },
+                        {
+                          "code": "5",
+                          "title": "누수"
+                        }
+                      ],
+                      "description": null
+                    },
+                    {
+                      "type": {
+                        "code": "s011",
+                        "title": "냉각수 수량"
+                      },
+                      "statusType": {
+                        "code": "2",
+                        "title": "적정"
+                      },
+                      "statusItemTypes": [
+                        {
+                          "code": "2",
+                          "title": "적정"
+                        },
+                        {
+                          "code": "8",
+                          "title": "부족"
+                        }
+                      ],
+                      "description": null
+                    }
+                  ]
+                },
+                {
+                  "type": {
+                    "code": "s012",
+                    "title": "커먼레일"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": {
+                "code": "S02",
+                "title": "변속기"
+              },
+              "price": null,
+              "children": [
+                {
+                  "type": {
+                    "code": "s0201",
+                    "title": "자동변속기(A/T)"
+                  },
+                  "statusType": null,
+                  "statusItemTypes": [],
+                  "description": null,
+                  "children": [
+                    {
+                      "type": {
+                        "code": "s013",
+                        "title": "오일누유"
+                      },
+                      "statusType": {
+                        "code": "3",
+                        "title": "없음"
+                      },
+                      "statusItemTypes": [
+                        {
+                          "code": "3",
+                          "title": "없음"
+                        },
+                        {
+                          "code": "4",
+                          "title": "미세누수"
+                        },
+                        {
+                          "code": "5",
+                          "title": "누수"
+                        }
+                      ],
+                      "description": null
+                    },
+                    {
+                      "type": {
+                        "code": "s014",
+                        "title": "오일유량 및 상태"
+                      },
+                      "statusType": null,
+                      "statusItemTypes": [
+                        {
+                          "code": "2",
+                          "title": "적정"
+                        },
+                        {
+                          "code": "8",
+                          "title": "부족"
+                        },
+                        {
+                          "code": "9",
+                          "title": "과다"
+                        }
+                      ],
+                      "description": null
+                    },
+                    {
+                      "type": {
+                        "code": "s015",
+                        "title": "작동상태(공회전)"
+                      },
+                      "statusType": {
+                        "code": "1",
+                        "title": "양호"
+                      },
+                      "statusItemTypes": [
+                        {
+                          "code": "1",
+                          "title": "양호"
+                        },
+                        {
+                          "code": "10",
+                          "title": "불량"
+                        }
+                      ],
+                      "description": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": {
+                "code": "S03",
+                "title": "동력전달"
+              },
+              "price": null,
+              "children": [
+                {
+                  "type": {
+                    "code": "s020",
+                    "title": "클러치 어셈블리"
+                  },
+                  "statusType": null,
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s021",
+                    "title": "등속조인트"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s022",
+                    "title": "추친축 및 베어링"
+                  },
+                  "statusType": null,
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s037",
+                    "title": "디피렌셜 기어"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": {
+                "code": "S04",
+                "title": "조향"
+              },
+              "price": null,
+              "children": [
+                {
+                  "type": {
+                    "code": "s023",
+                    "title": "동력조향 작동 오일 누유"
+                  },
+                  "statusType": {
+                    "code": "3",
+                    "title": "없음"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "3",
+                      "title": "없음"
+                    },
+                    {
+                      "code": "4",
+                      "title": "미세누수"
+                    },
+                    {
+                      "code": "5",
+                      "title": "누수"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "S0402",
+                    "title": "작동상태"
+                  },
+                  "statusType": null,
+                  "statusItemTypes": [],
+                  "description": null,
+                  "children": [
+                    {
+                      "type": {
+                        "code": "s025",
+                        "title": "스티어링 펌프"
+                      },
+                      "statusType": null,
+                      "statusItemTypes": [
+                        {
+                          "code": "1",
+                          "title": "양호"
+                        },
+                        {
+                          "code": "10",
+                          "title": "불량"
+                        }
+                      ],
+                      "description": null
+                    },
+                    {
+                      "type": {
+                        "code": "s024",
+                        "title": "스티어링 기어(MDPS포함)"
+                      },
+                      "statusType": {
+                        "code": "1",
+                        "title": "양호"
+                      },
+                      "statusItemTypes": [
+                        {
+                          "code": "1",
+                          "title": "양호"
+                        },
+                        {
+                          "code": "10",
+                          "title": "불량"
+                        }
+                      ],
+                      "description": null
+                    },
+                    {
+                      "type": {
+                        "code": "s038",
+                        "title": "스티어링 조인트"
+                      },
+                      "statusType": {
+                        "code": "1",
+                        "title": "양호"
+                      },
+                      "statusItemTypes": [
+                        {
+                          "code": "1",
+                          "title": "양호"
+                        },
+                        {
+                          "code": "10",
+                          "title": "불량"
+                        }
+                      ],
+                      "description": null
+                    },
+                    {
+                      "type": {
+                        "code": "s039",
+                        "title": "파워고압호스"
+                      },
+                      "statusType": null,
+                      "statusItemTypes": [
+                        {
+                          "code": "1",
+                          "title": "양호"
+                        },
+                        {
+                          "code": "10",
+                          "title": "불량"
+                        }
+                      ],
+                      "description": null
+                    },
+                    {
+                      "type": {
+                        "code": "s026",
+                        "title": "타이로드엔드 및 볼 조인트"
+                      },
+                      "statusType": {
+                        "code": "1",
+                        "title": "양호"
+                      },
+                      "statusItemTypes": [
+                        {
+                          "code": "1",
+                          "title": "양호"
+                        },
+                        {
+                          "code": "10",
+                          "title": "불량"
+                        }
+                      ],
+                      "description": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": {
+                "code": "S05",
+                "title": "제동"
+              },
+              "price": null,
+              "children": [
+                {
+                  "type": {
+                    "code": "s027",
+                    "title": "브레이크 마스터 실린더오일 누유"
+                  },
+                  "statusType": {
+                    "code": "3",
+                    "title": "없음"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "3",
+                      "title": "없음"
+                    },
+                    {
+                      "code": "4",
+                      "title": "미세누수"
+                    },
+                    {
+                      "code": "5",
+                      "title": "누수"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s028",
+                    "title": "브레이크 오일 누유"
+                  },
+                  "statusType": {
+                    "code": "3",
+                    "title": "없음"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "3",
+                      "title": "없음"
+                    },
+                    {
+                      "code": "4",
+                      "title": "미세누수"
+                    },
+                    {
+                      "code": "5",
+                      "title": "누수"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s029",
+                    "title": "배력장치 상태"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": {
+                "code": "S06",
+                "title": "전기"
+              },
+              "price": null,
+              "children": [
+                {
+                  "type": {
+                    "code": "s030",
+                    "title": "발전기 출력"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s031",
+                    "title": "시동 모터"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s032",
+                    "title": "와이퍼 모터 기능"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s033",
+                    "title": "실내송풍 모터"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s034",
+                    "title": "라디에이터 팬 모터"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                },
+                {
+                  "type": {
+                    "code": "s035",
+                    "title": "윈도우 모터"
+                  },
+                  "statusType": {
+                    "code": "1",
+                    "title": "양호"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "양호"
+                    },
+                    {
+                      "code": "10",
+                      "title": "불량"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": {
+                "code": "S07",
+                "title": "연료"
+              },
+              "price": null,
+              "children": [
+                {
+                  "type": {
+                    "code": "s036",
+                    "title": "연료누출(LP가스포함)"
+                  },
+                  "statusType": {
+                    "code": "3",
+                    "title": "없음"
+                  },
+                  "statusItemTypes": [
+                    {
+                      "code": "3",
+                      "title": "없음"
+                    },
+                    {
+                      "code": "11",
+                      "title": "있음"
+                    }
+                  ],
+                  "description": null,
+                  "children": []
+                }
+              ]
+            }
+          ],
+          "outers": [
+            {
+              "type": {
+                "code": "P034",
+                "title": "리어 도어(우)"
+              },
+              "statusTypes": [
+                {
+                  "code": "X",
+                  "title": "교환(교체)"
+                }
+              ],
+              "attributes": [
+                "RANK_ONE"
+              ]
+            },
+            {
+              "type": {
+                "code": "P022",
+                "title": "프론트 휀더(우)"
+              },
+              "statusTypes": [
+                {
+                  "code": "X",
+                  "title": "교환(교체)"
+                }
+              ],
+              "attributes": [
+                "RANK_ONE"
+              ]
+            },
+            {
+              "type": {
+                "code": "P062",
+                "title": "쿼터 패널(우)"
+              },
+              "statusTypes": [
+                {
+                  "code": "X",
+                  "title": "교환(교체)"
+                }
+              ],
+              "attributes": [
+                "RANK_TWO"
+              ]
+            },
+            {
+              "type": {
+                "code": "P032",
+                "title": "프론트 도어(우)"
+              },
+              "statusTypes": [
+                {
+                  "code": "X",
+                  "title": "교환(교체)"
+                }
+              ],
+              "attributes": [
+                "RANK_ONE"
+              ]
+            }
+          ],
+          "images": [],
+          "etcs": [
+            {
+              "type": {
+                "code": "",
+                "title": "수리필요"
+              },
+              "children": [
+                {
+                  "type": {
+                    "code": "e001",
+                    "title": "외장"
+                  },
+                  "exists": null,
+                  "statusTypes": [],
+                  "statusItemTypes": []
+                },
+                {
+                  "type": {
+                    "code": "e002",
+                    "title": "내장"
+                  },
+                  "exists": null,
+                  "statusTypes": [],
+                  "statusItemTypes": []
+                },
+                {
+                  "type": {
+                    "code": "e003",
+                    "title": "광택"
+                  },
+                  "exists": null,
+                  "statusTypes": [],
+                  "statusItemTypes": []
+                },
+                {
+                  "type": {
+                    "code": "e004",
+                    "title": "룸 클리링"
+                  },
+                  "exists": null,
+                  "statusTypes": [],
+                  "statusItemTypes": []
+                },
+                {
+                  "type": {
+                    "code": "e005",
+                    "title": "휠"
+                  },
+                  "exists": null,
+                  "statusTypes": [],
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "운전석 전"
+                    },
+                    {
+                      "code": "2",
+                      "title": "운전석 후"
+                    },
+                    {
+                      "code": "3",
+                      "title": "동반석 전"
+                    },
+                    {
+                      "code": "4",
+                      "title": "동반석 후"
+                    },
+                    {
+                      "code": "5",
+                      "title": "응급"
+                    }
+                  ]
+                },
+                {
+                  "type": {
+                    "code": "e006",
+                    "title": "타이어"
+                  },
+                  "exists": null,
+                  "statusTypes": [],
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "운전석 전"
+                    },
+                    {
+                      "code": "2",
+                      "title": "운전석 후"
+                    },
+                    {
+                      "code": "3",
+                      "title": "동반석 전"
+                    },
+                    {
+                      "code": "4",
+                      "title": "동반석 후"
+                    },
+                    {
+                      "code": "5",
+                      "title": "응급"
+                    }
+                  ]
+                },
+                {
+                  "type": {
+                    "code": "e007",
+                    "title": "유리"
+                  },
+                  "exists": null,
+                  "statusTypes": [],
+                  "statusItemTypes": []
+                }
+              ]
+            },
+            {
+              "type": {
+                "code": "",
+                "title": "기본품목"
+              },
+              "children": [
+                {
+                  "type": {
+                    "code": "e008",
+                    "title": "보유상태"
+                  },
+                  "exists": null,
+                  "statusTypes": [],
+                  "statusItemTypes": [
+                    {
+                      "code": "1",
+                      "title": "사용설명서"
+                    },
+                    {
+                      "code": "2",
+                      "title": "안전삼각대"
+                    },
+                    {
+                      "code": "3",
+                      "title": "잭"
+                    },
+                    {
+                      "code": "4",
+                      "title": "스패너"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "directManagement": null,
+          "inspectionSource": {
+            "code": "DIRECT_INPUT",
+            "inspectionVersion": null,
+            "reservationId": null,
+            "registrantId": "tjqz02",
+            "updaterId": "tjqz02"
+          }
+        },
+        "body_keys": [
+          "vehicleId",
+          "formats",
+          "master",
+          "price",
+          "inners",
+          "outers",
+          "images",
+          "etcs",
+          "directManagement",
+          "inspectionSource"
+        ]
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.673704",
+        "method": "GET",
+        "url": "https://api.encar.com/v1/vehicle/resume/valid?vehicleNo=06%EB%A3%A88748",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json;charset=UTF-8",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "via": "1.1 0a4b04fd8320fa2656dd71a777c24170.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "*",
+          "x-cache": "Miss from cloudfront",
+          "x-amz-cf-id": "JdKAPSmbsqQ4lCSAuW3m8zAzzDKm9SlxYFtJEiib7JzYXDp_Tl2Bcg==",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "server": "nginx",
+          "x-amz-cf-pop": "ICN80-P1"
+        },
+        "body_preview": {
+          "available": true
+        },
+        "body_keys": [
+          "available"
+        ]
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.677628",
+        "method": "GET",
+        "url": "https://automotive.encar.com/RealMedia/ads/adstream_sx.ads/encar.com/dc_detail@x64?btn_company=Kia&carId=41294903&salesmethod=general",
+        "status": 200,
+        "status_text": "OK",
+        "content_type": "text/html; charset=UTF-8",
+        "response_headers": {
+          "cache-control": "no-cache,no-store,private",
+          "pragma": "no-cache",
+          "connection": "close",
+          "access-control-allow-credentials": "true",
+          "expires": "Fri, 30 Oct 1998 14:19:41 GMT",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "p3p": "CP=\"NON NID PSAa PSDa OUR IND UNI COM NAV STA\",policyref=\"/w3c/p3p.xml\"",
+          "content-length": "300",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "vary": "Origin",
+          "server": "Apache/2.2"
+        },
+        "body_preview": "{\r\n  \"content\": { \r\n    \"btnad\" : {\r\n      \"text\":\"리스상품 조회\",\r\n      \"clickUrl\":\"https://automotive.encar.com/RealMedia/ads/click_lx.ads/encar.com/dc_detail/L19/799210028/x64/encar2/HCS_lease_2601/HCS_lease_2601_v2.html/30384c6b50576c736a53674143355253\",\r\n      \"target\":\"1\"\r\n    }\r\n  }\r\n}",
+        "body_keys": null
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.678578",
+        "method": "GET",
+        "url": "https://automotive.encar.com/RealMedia/ads/adstream_sx.ads/encar.com/dc_detail@x56?btn_company=Kia&carId=41294903&salesmethod=general",
+        "status": 200,
+        "status_text": "OK",
+        "content_type": "text/html; charset=UTF-8",
+        "response_headers": {
+          "cache-control": "no-cache,no-store,private",
+          "pragma": "no-cache",
+          "connection": "close",
+          "access-control-allow-credentials": "true",
+          "expires": "Fri, 30 Oct 1998 14:19:41 GMT",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "p3p": "CP=\"NON NID PSAa PSDa OUR IND UNI COM NAV STA\",policyref=\"/w3c/p3p.xml\"",
+          "content-length": "389",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "vary": "Origin",
+          "server": "Apache/2.2"
+        },
+        "body_preview": "{\r\n  \"content\": { \r\n    \"btnad\" : {\r\n      \"imgurl\":\"https://daimg.encar.com/da/202511/samsungfire_direct/samsungfire_direct_insur_251105.jpg\",\r\n      \"clickUrl\":\"https://automotive.encar.com/RealMedia/ads/click_lx.ads/encar.com/dc_detail/L19/633787878/x56/encar2/samsungfire_insur2_2601/samsungfire_insur2_2601_v2.html/30384c6b50576c736a53674143367658\",\r\n      \"target\":\"1\"\r\n    }\r\n  }\r\n}",
+        "body_keys": null
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.679102",
+        "method": "POST",
+        "url": "https://sentry.io/api/1552356/envelope/?sentry_key=e8f81f81ffdb466080191a409dfd30fa&sentry_version=7&sentry_client=sentry.javascript.browser%2F8.20.0",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json",
+        "response_headers": {
+          "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+          "access-control-expose-headers": "x-sentry-error,x-sentry-rate-limits,retry-after",
+          "x-envoy-upstream-service-time": "1",
+          "cross-origin-resource-policy": "cross-origin",
+          "via": "1.1 google",
+          "access-control-allow-origin": "*",
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-length": "2",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "content-type": "application/json",
+          "vary": "origin, access-control-request-method, access-control-request-headers",
+          "server": "nginx"
+        },
+        "body_preview": {},
+        "body_keys": [],
+        "post_data": "{\"sent_at\":\"2026-01-18T07:35:04.255Z\",\"sdk\":{\"name\":\"sentry.javascript.browser\",\"version\":\"8.20.0\"}}\n{\"type\":\"session\"}\n{\"sid\":\"1803f32fb5cd434c9d466f0dd70eaca6\",\"init\":true,\"started\":\"2026-01-18T07:35:04.255Z\",\"timestamp\":\"2026-01-18T07:35:04.255Z\",\"status\":\"ok\",\"errors\":0,\"attrs\":{\"release\":\"45d0dd6d737414aceb02beee950ad4ec9e354409\",\"environment\":\"prod\",\"user_agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36\"}}"
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.679486",
+        "method": "GET",
+        "url": "https://automotive.encar.com/RealMedia/ads/adstream_sx.ads/encar.com/dc_detail@x32?btn_company=Kia&carId=41294903&salesmethod=general",
+        "status": 200,
+        "status_text": "OK",
+        "content_type": "text/html; charset=UTF-8",
+        "response_headers": {
+          "cache-control": "no-cache,no-store,private",
+          "pragma": "no-cache",
+          "connection": "close",
+          "access-control-allow-credentials": "true",
+          "expires": "Fri, 30 Oct 1998 14:19:41 GMT",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "p3p": "CP=\"NON NID PSAa PSDa OUR IND UNI COM NAV STA\",policyref=\"/w3c/p3p.xml\"",
+          "content-length": "305",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "vary": "Origin",
+          "server": "Apache/2.2"
+        },
+        "body_preview": "{\r\n  \"content\": { \r\n    \"btnad\" : {\r\n      \"text\":\"대출상품 조회\",\r\n      \"clickUrl\":\"https://automotive.encar.com/RealMedia/ads/click_lx.ads/encar.com/dc_detail/L19/1568212830/x32/encar2/HCS_capital_2601/HCS_capital_2601_v2.html/30384c6b50576c736a53674143366239\",\r\n      \"target\":\"1\"\r\n    }\r\n  }\r\n}",
+        "body_keys": null
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.679691",
+        "method": "GET",
+        "url": "https://automotive.encar.com/RealMedia/ads/adstream_sx.ads/encar.com/dc_detail@x67?city=003&company=detail_Kia&detail_ca_SUV=checked&fuel_detail=002&mileage=section6&modelGroup=detail_Kia_Sorento&pageid=dc&price=PM1000&salesmethod=general&seller=dealer&service=none&year=2017",
+        "status": 200,
+        "status_text": "OK",
+        "content_type": "text/html; charset=UTF-8",
+        "response_headers": {
+          "cache-control": "no-cache,no-store,private",
+          "pragma": "no-cache",
+          "connection": "close",
+          "access-control-allow-credentials": "true",
+          "expires": "Fri, 30 Oct 1998 14:19:41 GMT",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "p3p": "CP=\"NON NID PSAa PSDa OUR IND UNI COM NAV STA\",policyref=\"/w3c/p3p.xml\"",
+          "content-length": "810",
+          "date": "Sun, 18 Jan 2026 07:35:03 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "vary": "Origin",
+          "server": "Apache/2.2"
+        },
+        "body_preview": "{\r\n  \"content\": { \r\n    \"expand\" : {\r\n      \"adconnection\":\"\",\r\n      \"imgURL_default\":\"https://daimg.encar.com/da/202512/toyota_cpo/toyota_cpo_listex_default_251210.jpg\",\r\n      \"imgURL_expand\":\"https://daimg.encar.com/da/202512/toyota_cpo/toyota_cpo_listex_expand_251128.jpg\",\r\n      \"imgURL_object\":\"https://daimg.encar.com/da/202402/toyota/toyota_listex_object_240131.png\",\r\n      \"target\":\"blank\",\r\n      \"clickUrl\":\"https://automotive.encar.com/RealMedia/ads/click_lx.ads/encar.com/dc_detail/L1",
+        "body_keys": null
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.680177",
+        "method": "GET",
+        "url": "https://automotive.encar.com/RealMedia/ads/adstream_sx.ads/encar.com/dc_detail@x55?btn_company=Kia&carId=41294903&salesmethod=general",
+        "status": 200,
+        "status_text": "OK",
+        "content_type": "text/html; charset=UTF-8",
+        "response_headers": {
+          "cache-control": "no-cache,no-store,private",
+          "pragma": "no-cache",
+          "connection": "close",
+          "access-control-allow-credentials": "true",
+          "expires": "Fri, 30 Oct 1998 14:19:41 GMT",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "p3p": "CP=\"NON NID PSAa PSDa OUR IND UNI COM NAV STA\",policyref=\"/w3c/p3p.xml\"",
+          "content-length": "356",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "vary": "Origin",
+          "server": "Apache/2.2"
+        },
+        "body_preview": "{\r\n  \"content\": { \r\n    \"btnad\" : {\r\n      \"imgurl\":\"https://daimg.encar.com/da/202109/encar/db_insur_btn2_v3.jpg\",\r\n      \"clickUrl\":\"https://automotive.encar.com/RealMedia/ads/click_lx.ads/encar.com/dc_detail/L19/1763411751/x55/encar2/dbdirect_insur1_2601/dbdirect_insur1_2601_v2.html/30384c6b50576c736a53674143395461\",\r\n      \"target\":\"1\"\r\n    }\r\n  }\r\n}",
+        "body_keys": null
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.717368",
+        "method": "POST",
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dl=https%3A%2F%2Ffem.encar.com%2Fcars%2Fdetail%2F41294903&scrsrc=www.googletagmanager.com&rnd=2121119857.1768721705&dt=%EB%8D%94%20%EB%89%B4%20%EC%8F%98%EB%A0%8C%ED%86%A0%20%EB%94%94%EC%A0%A4%202.0%204WD%20%ED%94%84%EB%A0%88%EC%8A%A4%ED%8B%B0%EC%A7%80%20%EC%9D%B8%EC%B2%9C%20%EC%A4%91%EA%B3%A0%EC%B0%A8%20%3A%20%EC%97%94%EC%B9%B4%20-%20%EB%93%9C%EB%A6%BC%EC%B9%B4%20%ED%94%8C&auid=1963404643.1768721705&navt=n&npa=0&gtm=45He61e1h1v838732028za200zd838732028xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527907~104528501~104684208~104684211~105391252~115616986~115938466~115938468~117041588&tft=1768721704514&tfd=1036&apve=1&apvf=f",
+        "status": 200,
+        "status_text": "",
+        "content_type": "",
+        "response_headers": {},
+        "body_preview": null,
+        "body_keys": null,
+        "post_data": null,
+        "post_data_json": null
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.724337",
+        "method": "GET",
+        "url": "https://api.encar.com/v1/readside/record/vehicle/41294903/open?vehicleNo=06%EB%A3%A88748",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json;charset=UTF-8",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "via": "1.1 0a4b04fd8320fa2656dd71a777c24170.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "*",
+          "x-cache": "Miss from cloudfront",
+          "x-amz-cf-id": "Lz6NmOfN6hBWHZ6KqbRZ_IKBR08toNy6FVf5E7s8XsI1zVef27L8aw==",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "server": "nginx/1.22.1",
+          "x-amz-cf-pop": "ICN80-P1"
+        },
+        "body_preview": {
+          "openData": true,
+          "regDate": "2026-01-07T10:11:52.639956",
+          "carNo": "06루8748",
+          "year": "2018",
+          "maker": "기아",
+          "carKind": "1",
+          "use": "2",
+          "displacement": "1995",
+          "carName": null,
+          "firstDate": "2017-12-19",
+          "fuel": "디젤",
+          "carShape": "SUV 5도어",
+          "model": null,
+          "transmission": null,
+          "carNameCode": null,
+          "myAccidentCnt": 3,
+          "otherAccidentCnt": 2,
+          "ownerChangeCnt": 1,
+          "robberCnt": 0,
+          "robberDate": null,
+          "totalLossCnt": 0,
+          "totalLossDate": null,
+          "floodTotalLossCnt": 0,
+          "floodPartLossCnt": null,
+          "floodDate": null,
+          "government": 0,
+          "business": 0,
+          "loan": 0,
+          "carNoChangeCnt": 0,
+          "myAccidentCost": 8600348,
+          "otherAccidentCost": 3945748,
+          "carInfoChanges": [
+            {
+              "date": "2017-12-19",
+              "carNo": "06루XXXX"
+            }
+          ],
+          "carInfoUse1s": [
+            "2"
+          ],
+          "carInfoUse2s": [
+            "1"
+          ],
+          "ownerChanges": [
+            "2025-12-19"
+          ],
+          "notJoinDate1": null,
+          "notJoinDate2": null,
+          "notJoinDate3": null,
+          "notJoinDate4": null,
+          "notJoinDate5": null,
+          "accidentCnt": 5,
+          "accidents": [
+            {
+              "type": "1",
+              "date": "2023-10-21",
+              "insuranceBenefit": 1352000,
+              "partCost": 2128771,
+              "laborCost": 1137300,
+              "paintingCost": 605519
+            },
+            {
+              "type": "3",
+              "date": "2023-10-21",
+              "insuranceBenefit": 1568398,
+              "partCost": 1137800,
+              "laborCost": 1004400,
+              "paintingCost": 982148
+            },
+            {
+              "type": "2",
+              "date": "2022-11-28",
+              "insuranceBenefit": 2820850,
+              "partCost": 154299,
+              "laborCost": 478410,
+              "paintingCost": 527869
+            },
+            {
+              "type": "1",
+              "date": "2022-09-26",
+              "insuranceBenefit": 3424990,
+              "partCost": 1685190,
+              "laborCost": 802130,
+              "paintingCost": 1080860
+            },
+            {
+              "type": "3",
+              "date": "2022-08-06",
+              "insuranceBenefit": 1481830,
+              "partCost": 47700,
+              "laborCost": 191360,
+              "paintingCost": 582340
+            }
+          ]
+        },
+        "body_keys": [
+          "openData",
+          "regDate",
+          "carNo",
+          "year",
+          "maker",
+          "carKind",
+          "use",
+          "displacement",
+          "carName",
+          "firstDate",
+          "fuel",
+          "carShape",
+          "model",
+          "transmission",
+          "carNameCode",
+          "myAccidentCnt",
+          "otherAccidentCnt",
+          "ownerChangeCnt",
+          "robberCnt",
+          "robberDate",
+          "totalLossCnt",
+          "totalLossDate",
+          "floodTotalLossCnt",
+          "floodPartLossCnt",
+          "floodDate",
+          "government",
+          "business",
+          "loan",
+          "carNoChangeCnt",
+          "myAccidentCost",
+          "otherAccidentCost",
+          "carInfoChanges",
+          "carInfoUse1s",
+          "carInfoUse2s",
+          "ownerChanges",
+          "notJoinDate1",
+          "notJoinDate2",
+          "notJoinDate3",
+          "notJoinDate4",
+          "notJoinDate5",
+          "accidentCnt",
+          "accidents"
+        ]
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.781061",
+        "method": "GET",
+        "url": "https://automotive.encar.com/RealMedia/ads/adstream_sx.ads/encar.com/dc_detail@x68",
+        "status": 200,
+        "status_text": "OK",
+        "content_type": "text/html; charset=UTF-8",
+        "response_headers": {
+          "cache-control": "no-cache,no-store,private",
+          "pragma": "no-cache",
+          "connection": "close",
+          "access-control-allow-credentials": "true",
+          "expires": "Fri, 30 Oct 1998 14:19:41 GMT",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "p3p": "CP=\"NON NID PSAa PSDa OUR IND UNI COM NAV STA\",policyref=\"/w3c/p3p.xml\"",
+          "content-length": "406",
+          "date": "Sun, 18 Jan 2026 07:35:04 GMT",
+          "content-type": "text/html; charset=UTF-8",
+          "vary": "Origin",
+          "server": "Apache/2.2"
+        },
+        "body_preview": "{\r\n  \"content\": { \r\n    \"random\" : {\r\n      \"imgURL\":\"https://daimg.encar.com/da/202511/samsungfire_direct/samsungfire_direct_random_251105.png\",\r\n      \"target\":\"blank\",\r\n      \"clickUrl\":\"https://automotive.encar.com/RealMedia/ads/click_lx.ads/encar.com/dc_detail/L19/43138786/x68/encar2/samsungfire_direct_Random_2601/samsungfire_direct_Random_2601.html/30384c6b50576c736a53674143395461?\"\r\n    }\r\n  }\r\n}",
+        "body_keys": null
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.858286",
+        "method": "GET",
+        "url": "https://nam.veta.naver.com/nac/2",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json",
+        "response_headers": {
+          "content-encoding": "gzip",
+          "access-control-allow-credentials": "true",
+          "referrer-policy": "unsafe-url",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "date": "Sun, 18 Jan 2026 07:35:05 GMT",
+          "content-type": "application/json",
+          "vary": "Origin",
+          "server": "nfront"
+        },
+        "body_preview": {
+          "nac": "BVClB8QD1SnU"
+        },
+        "body_keys": [
+          "nac"
+        ]
+      },
+      {
+        "timestamp": "2026-01-18T16:35:04.953751",
+        "method": "POST",
+        "url": "https://cognito-identity.ap-northeast-2.amazonaws.com/",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/x-amz-json-1.1",
+        "response_headers": {
+          "x-amzn-requestid": "4e524bdd-3319-4be6-ba75-51ed4c2b393c",
+          "strict-transport-security": "max-age=31536000; includeSubDomains",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "x-amzn-RequestId,x-amzn-ErrorType,x-amzn-ErrorMessage,Date",
+          "content-length": "68",
+          "date": "Sun, 18 Jan 2026 07:35:05 GMT",
+          "content-type": "application/x-amz-json-1.1"
+        },
+        "body_preview": null,
+        "body_keys": null,
+        "post_data": "{\"IdentityPoolId\":\"ap-northeast-2:7fbb4026-7b49-4ca4-a93e-bfae7bf48d3d\"}",
+        "post_data_json": {
+          "IdentityPoolId": "ap-northeast-2:7fbb4026-7b49-4ca4-a93e-bfae7bf48d3d"
+        }
+      },
+      {
+        "timestamp": "2026-01-18T16:35:05.012399",
+        "method": "GET",
+        "url": "https://wa.onelink.me/v1/onelink",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "via": "1.1 89fe6194322eb92ad73ad05b274371f2.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "x-cache": "Miss from cloudfront",
+          "content-length": "13",
+          "x-amz-cf-id": "Tmrfx3NO53m3g_V2IIwsQUg68X6J-VRfi_hFEadpRBqth3DAsIiwSw==",
+          "date": "Sun, 18 Jan 2026 07:35:05 GMT",
+          "content-type": "application/json",
+          "x-amz-cf-pop": "ICN80-P1",
+          "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept"
+        },
+        "body_preview": {
+          "cookie": ""
+        },
+        "body_keys": [
+          "cookie"
+        ]
+      },
+      {
+        "timestamp": "2026-01-18T16:35:05.055793",
+        "method": "POST",
+        "url": "https://cognito-identity.ap-northeast-2.amazonaws.com/",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/x-amz-json-1.1",
+        "response_headers": {
+          "x-amzn-requestid": "0e64376d-c85c-4bfe-95d1-731075595ff4",
+          "strict-transport-security": "max-age=31536000; includeSubDomains",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "x-amzn-RequestId,x-amzn-ErrorType,x-amzn-ErrorMessage,Date",
+          "content-length": "1809",
+          "date": "Sun, 18 Jan 2026 07:35:05 GMT",
+          "content-type": "application/x-amz-json-1.1"
+        },
+        "body_preview": null,
+        "body_keys": null,
+        "post_data": "{\"IdentityId\":\"ap-northeast-2:4803ab9a-5eb4-c924-010b-eb5d368e2b0b\"}",
+        "post_data_json": {
+          "IdentityId": "ap-northeast-2:4803ab9a-5eb4-c924-010b-eb5d368e2b0b"
+        }
+      },
+      {
+        "timestamp": "2026-01-18T16:35:05.287289",
+        "method": "POST",
+        "url": "https://firehose.ap-northeast-2.amazonaws.com/",
+        "status": 200,
+        "status_text": "OK",
+        "content_type": "application/x-amz-json-1.1",
+        "response_headers": {
+          "access-control-expose-headers": "x-amz-request-id,x-amz-id-2,x-amzn-RequestId,x-amzn-ErrorType,x-amzn-ErrorMessage,Date",
+          "content-encoding": "gzip",
+          "x-amzn-requestid": "cb5c279a-e549-ea1a-aaba-a8f33df7a11a",
+          "access-control-allow-origin": "*",
+          "content-length": "246",
+          "date": "Sun, 18 Jan 2026 07:35:05 GMT",
+          "content-type": "application/x-amz-json-1.1",
+          "x-amz-id-2": "XuWdYySkHz5D6mX8ZxPTMtQnkevFeXDDsZmirCL1oeSP18uSEO8Ph8boxNLHGTyE6R+f/YgkDXWHs7ODeKbkWzmproAddETd"
+        },
+        "body_preview": null,
+        "body_keys": null,
+        "post_data": "{\"DeliveryStreamName\":\"user-data-prod-part\",\"Record\":{\"Data\":\"eyJkYXRhIjp7InNjcmVlbm5hbWUiOiLssKjrn4nsg4HshLgiLCJldmVudHR5cGUiOiJBQ1RJT04iLCJldmVudG5hbWUiOiLsu6jthZDsuKDrhbjstpwiLCJleHRyYSI6eyJwYXRobmFtZSI6Ii9jYXJzL2RldGFpbC80MTI5NDkwMyJ9LCJwYXJhbSI6eyJhZF90eXBlIjoibm9ybWFsIiwiY2FydHlwZSI6IkNBUiIsImNhcnNlcnZpY2V0eXBlIjoiIiwiY2Fyc2VsbHR5cGUiOiIiLCJjYXJpZCI6IjQxMjk0OTAzIiwic2VsbGVyaWQiOiJ0anF6MDIiLCJwcmljZSI6IjEyNDAiLCJzdGF0dXMiOiJBRFZFUlRJU0UiLCJpbXByZXNzaW9uIjoi7J2066+47KeALOq4sOuzuOygleuztCzrs7Ttl5jsnbTroKUs7Iug7LCo67mE6rWQIn19LCJjb21tb24iOnsidXJsIjoiaHR0cHM6Ly9mZW0uZW5jYXIuY29tL2NhcnMvZGV0YWlsLzQxMjk0OTAzIiwicmVmZXJyZXIiOiIiLCJzY3JlZW4iOiIxMjgweDcyMCIsImxhbmd1YWdlIjoiZW4iLCJ1c2VyYWdlbnQiOiJNb3ppbGxhLzUuMCAoTWFjaW50b3NoOyBJbnRlbCBNYWMgT1MgWCAxMF8xNV83KSBBcHBsZVdlYktpdC81MzcuMzYiLCJzZGt2ZXJzaW9uIjoiMS4yLjgiLCJldmVudHRpbWUiOjE3Njg3MjE3MDQ4NDEsInMzdGltZSI6MTc2ODc1NDEwNCwicGNpZCI6IjE3Njg3MjE3MDQ1MjY1ODMxODg0MjY1IiwicGxhdGZvcm0iOiJwYyIsInNlcnZpY2UiOiJlbmNhciIsImh0bWxsYW5nIjoia28iLCJzZXNzaW9uaWQiOiIzNWE5ODM4Yzc2ODcyMTcwNDUyIiwibGFuZGluZ3VybCI6Imh0dHBzOi8vZmVtLmVuY2FyLmNvbS9jYXJzL2RldGFpbC80MTI5NDkwMyIsImRhdGFyb3drZXkiOiJkYTJmMzE3Njg3MjE3MDQ4NDEiLCJ1c2VyaXAiOiIyMTEuMTk0LjIyOC42MSIsInVzZXJpZCI6IiIsInVzZXJ0eXBlIjoiIiwidXNlcnBsYXRmb3JtIjoiIn19Cg==\"}}",
+        "post_data_json": {
+          "DeliveryStreamName": "user-data-prod-part",
+          "Record": {
+            "Data": "eyJkYXRhIjp7InNjcmVlbm5hbWUiOiLssKjrn4nsg4HshLgiLCJldmVudHR5cGUiOiJBQ1RJT04iLCJldmVudG5hbWUiOiLsu6jthZDsuKDrhbjstpwiLCJleHRyYSI6eyJwYXRobmFtZSI6Ii9jYXJzL2RldGFpbC80MTI5NDkwMyJ9LCJwYXJhbSI6eyJhZF90eXBlIjoibm9ybWFsIiwiY2FydHlwZSI6IkNBUiIsImNhcnNlcnZpY2V0eXBlIjoiIiwiY2Fyc2VsbHR5cGUiOiIiLCJjYXJpZCI6IjQxMjk0OTAzIiwic2VsbGVyaWQiOiJ0anF6MDIiLCJwcmljZSI6IjEyNDAiLCJzdGF0dXMiOiJBRFZFUlRJU0UiLCJpbXByZXNzaW9uIjoi7J2066+47KeALOq4sOuzuOygleuztCzrs7Ttl5jsnbTroKUs7Iug7LCo67mE6rWQIn19LCJjb21tb24iOnsidXJsIjoiaHR0cHM6Ly9mZW0uZW5jYXIuY29tL2NhcnMvZGV0YWlsLzQxMjk0OTAzIiwicmVmZXJyZXIiOiIiLCJzY3JlZW4iOiIxMjgweDcyMCIsImxhbmd1YWdlIjoiZW4iLCJ1c2VyYWdlbnQiOiJNb3ppbGxhLzUuMCAoTWFjaW50b3NoOyBJbnRlbCBNYWMgT1MgWCAxMF8xNV83KSBBcHBsZVdlYktpdC81MzcuMzYiLCJzZGt2ZXJzaW9uIjoiMS4yLjgiLCJldmVudHRpbWUiOjE3Njg3MjE3MDQ4NDEsInMzdGltZSI6MTc2ODc1NDEwNCwicGNpZCI6IjE3Njg3MjE3MDQ1MjY1ODMxODg0MjY1IiwicGxhdGZvcm0iOiJwYyIsInNlcnZpY2UiOiJlbmNhciIsImh0bWxsYW5nIjoia28iLCJzZXNzaW9uaWQiOiIzNWE5ODM4Yzc2ODcyMTcwNDUyIiwibGFuZGluZ3VybCI6Imh0dHBzOi8vZmVtLmVuY2FyLmNvbS9jYXJzL2RldGFpbC80MTI5NDkwMyIsImRhdGFyb3drZXkiOiJkYTJmMzE3Njg3MjE3MDQ4NDEiLCJ1c2VyaXAiOiIyMTEuMTk0LjIyOC42MSIsInVzZXJpZCI6IiIsInVzZXJ0eXBlIjoiIiwidXNlcnBsYXRmb3JtIjoiIn19Cg=="
+          }
+        }
+      },
+      {
+        "timestamp": "2026-01-18T16:35:05.297401",
+        "method": "POST",
+        "url": "https://firehose.ap-northeast-2.amazonaws.com/",
+        "status": 200,
+        "status_text": "OK",
+        "content_type": "application/x-amz-json-1.1",
+        "response_headers": {
+          "access-control-expose-headers": "x-amz-request-id,x-amz-id-2,x-amzn-RequestId,x-amzn-ErrorType,x-amzn-ErrorMessage,Date",
+          "content-encoding": "gzip",
+          "x-amzn-requestid": "d9306b54-94cf-f768-b8d6-e43dbb6d0d5f",
+          "access-control-allow-origin": "*",
+          "content-length": "246",
+          "date": "Sun, 18 Jan 2026 07:35:05 GMT",
+          "content-type": "application/x-amz-json-1.1",
+          "x-amz-id-2": "Sr6FqSre6aYUW7KEgGj13888tuy+xmDYBMkAKCORUjbQqVb96t+gkN1NfB9NMvLdZmU4w9LEaGC1WqE2Rv8SJLrXzuyHXwEY"
+        },
+        "body_preview": null,
+        "body_keys": null,
+        "post_data": "{\"DeliveryStreamName\":\"user-data-prod-part\",\"Record\":{\"Data\":\"eyJkYXRhIjp7InNjcmVlbm5hbWUiOiLssKjrn4nsg4HshLgiLCJldmVudHR5cGUiOiJWSUVXIiwiZXZlbnRuYW1lIjoiIiwiZXh0cmEiOnsicGF0aG5hbWUiOiIvY2Fycy9kZXRhaWwvNDEyOTQ5MDMifSwicGFyYW0iOnsiYWRfdHlwZSI6Im5vcm1hbCIsImNhcnR5cGUiOiJDQVIiLCJjYXJzZXJ2aWNldHlwZSI6IiIsImNhcnNlbGx0eXBlIjoiIiwiY2FyaWQiOiI0MTI5NDkwMyIsInNlbGxlcmlkIjoidGpxejAyIiwicHJpY2UiOiIxMjQwIiwic3RhdHVzIjoiQURWRVJUSVNFIn19LCJjb21tb24iOnsidXJsIjoiaHR0cHM6Ly9mZW0uZW5jYXIuY29tL2NhcnMvZGV0YWlsLzQxMjk0OTAzIiwicmVmZXJyZXIiOiIiLCJzY3JlZW4iOiIxMjgweDcyMCIsImxhbmd1YWdlIjoiZW4iLCJ1c2VyYWdlbnQiOiJNb3ppbGxhLzUuMCAoTWFjaW50b3NoOyBJbnRlbCBNYWMgT1MgWCAxMF8xNV83KSBBcHBsZVdlYktpdC81MzcuMzYiLCJzZGt2ZXJzaW9uIjoiMS4yLjgiLCJldmVudHRpbWUiOjE3Njg3MjE3MDQ1ODIsInMzdGltZSI6MTc2ODc1NDEwNCwicGNpZCI6IjE3Njg3MjE3MDQ1MjY1ODMxODg0MjY1IiwicGxhdGZvcm0iOiJwYyIsInNlcnZpY2UiOiJlbmNhciIsImh0bWxsYW5nIjoia28iLCJzZXNzaW9uaWQiOiIzNWE5ODM4Yzc2ODcyMTcwNDUyIiwibGFuZGluZ3VybCI6Imh0dHBzOi8vZmVtLmVuY2FyLmNvbS9jYXJzL2RldGFpbC80MTI5NDkwMyIsImRhdGFyb3drZXkiOiJhNDZkNTE3Njg3MjE3MDQ1ODMiLCJ1c2VyaXAiOiIyMTEuMTk0LjIyOC42MSIsInVzZXJpZCI6IiIsInVzZXJ0eXBlIjoiIiwidXNlcnBsYXRmb3JtIjoiIn19Cg==\"}}",
+        "post_data_json": {
+          "DeliveryStreamName": "user-data-prod-part",
+          "Record": {
+            "Data": "eyJkYXRhIjp7InNjcmVlbm5hbWUiOiLssKjrn4nsg4HshLgiLCJldmVudHR5cGUiOiJWSUVXIiwiZXZlbnRuYW1lIjoiIiwiZXh0cmEiOnsicGF0aG5hbWUiOiIvY2Fycy9kZXRhaWwvNDEyOTQ5MDMifSwicGFyYW0iOnsiYWRfdHlwZSI6Im5vcm1hbCIsImNhcnR5cGUiOiJDQVIiLCJjYXJzZXJ2aWNldHlwZSI6IiIsImNhcnNlbGx0eXBlIjoiIiwiY2FyaWQiOiI0MTI5NDkwMyIsInNlbGxlcmlkIjoidGpxejAyIiwicHJpY2UiOiIxMjQwIiwic3RhdHVzIjoiQURWRVJUSVNFIn19LCJjb21tb24iOnsidXJsIjoiaHR0cHM6Ly9mZW0uZW5jYXIuY29tL2NhcnMvZGV0YWlsLzQxMjk0OTAzIiwicmVmZXJyZXIiOiIiLCJzY3JlZW4iOiIxMjgweDcyMCIsImxhbmd1YWdlIjoiZW4iLCJ1c2VyYWdlbnQiOiJNb3ppbGxhLzUuMCAoTWFjaW50b3NoOyBJbnRlbCBNYWMgT1MgWCAxMF8xNV83KSBBcHBsZVdlYktpdC81MzcuMzYiLCJzZGt2ZXJzaW9uIjoiMS4yLjgiLCJldmVudHRpbWUiOjE3Njg3MjE3MDQ1ODIsInMzdGltZSI6MTc2ODc1NDEwNCwicGNpZCI6IjE3Njg3MjE3MDQ1MjY1ODMxODg0MjY1IiwicGxhdGZvcm0iOiJwYyIsInNlcnZpY2UiOiJlbmNhciIsImh0bWxsYW5nIjoia28iLCJzZXNzaW9uaWQiOiIzNWE5ODM4Yzc2ODcyMTcwNDUyIiwibGFuZGluZ3VybCI6Imh0dHBzOi8vZmVtLmVuY2FyLmNvbS9jYXJzL2RldGFpbC80MTI5NDkwMyIsImRhdGFyb3drZXkiOiJhNDZkNTE3Njg3MjE3MDQ1ODMiLCJ1c2VyaXAiOiIyMTEuMTk0LjIyOC42MSIsInVzZXJpZCI6IiIsInVzZXJ0eXBlIjoiIiwidXNlcnBsYXRmb3JtIjoiIn19Cg=="
+          }
+        }
+      },
+      {
+        "timestamp": "2026-01-18T16:35:05.341212",
+        "method": "POST",
+        "url": "https://wa.appsflyer.com/events?site-id=69ba833a-bc43-46b8-92b4-c56f3e2d40c5",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json",
+        "response_headers": {
+          "strict-transport-security": "max-age=31536000",
+          "access-control-allow-credentials": "true",
+          "via": "1.1 58834681d4d58edff70e15111a78d538.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "x-cache": "Miss from cloudfront",
+          "content-length": "73",
+          "x-amz-cf-id": "SzbHAmopVy9zpBYEf7kHY-JP5bdTnNq-B6CPXPCkWWaTI5zl-Pm37g==",
+          "date": "Sun, 18 Jan 2026 07:35:05 GMT",
+          "content-type": "application/json",
+          "x-amz-cf-pop": "ICN80-P2",
+          "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept"
+        },
+        "body_preview": {
+          "cookie": "e25e6609-52f7-48a4-b48e-86095faf0e68-p",
+          "domain": ".encar.com"
+        },
+        "body_keys": [
+          "cookie",
+          "domain"
+        ],
+        "post_data": "{\"data\":{\"eventType\":\"LOAD\",\"webAppId\":\"69ba833a-bc43-46b8-92b4-c56f3e2d40c5\"},\"meta\":{\"userAgent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36\",\"webDriver\":\"ENABLED\",\"languageKey\":\"en-US\",\"colorDepthKey\":24,\"cookieEnabled\":true,\"deviceMemoryKey\":8,\"pixelRatioKey\":1,\"screenResolutionWidth\":1280,\"screenResolutionHeight\":720,\"locationHref\":\"https://fem.encar.com/cars/detail/41294903\",\"locationSearch\":\"\",\"locationOrigin\":\"https://fem.encar.com\",\"screenOrientation\":{\"angle\":0,\"type\":\"landscape-primary\"},\"availableScreenResolutionWidth\":1280,\"availableScreenResolutionHeight\":720,\"timezoneOffset\":-540,\"timeZone\":\"Asia/Seoul\",\"sessionStorageKey\":\"ENABLED\",\"localStorageKey\":\"ENABLED\",\"indexedDbKey\":\"ENABLED\",\"addBehaviorKey\":\"NOT_SUPPORTED\",\"openDatabaseKey\":\"NOT_SUPPORTED\",\"cpuClassKey\":\"NOT_SUPPORTED\",\"platformKey\":\"ENABLED\",\"doNotTrackKey\":\"NOT_SUPPORTED\",\"isCanvasSupported\":\"ENABLED\",\"adBlockKey\":\"DISABLED\",\"hasLiedLanguagesKey\":\"DISABLED\",\"javaEnabled\":\"DISABLED\",\"deviceClockSpeed\":1185.9000000357628,\"loadEventStart\":0,\"loadEventEnd\":0,\"loadTime\":0,\"documentLoad\":618,\"version\":{\"BASE\":\"0.0.59\",\"PBA\":\"0.0.59\",\"BANNERS\":\"0.0.59\"},\"query\":{},\"referrer\":\"\",\"timestamp\":1768721704663,\"lastInteractionTimestamp\":1768721704663,\"isDevMode\":false,\"clientHints\":{\"architecture\":\"x86\",\"bitness\":\"64\",\"brands\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}]},\"mobile\":false,\"model\":\"\",\"platform\":\"macOS\",\"platformVersion\":\"10_15_7\",\"uaFullVersion\":\"139.0.7258.5\"}}}",
+        "post_data_json": {
+          "data": {
+            "eventType": "LOAD",
+            "webAppId": "69ba833a-bc43-46b8-92b4-c56f3e2d40c5"
+          },
+          "meta": {
+            "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+            "webDriver": "ENABLED",
+            "languageKey": "en-US",
+            "colorDepthKey": 24,
+            "cookieEnabled": true,
+            "deviceMemoryKey": 8,
+            "pixelRatioKey": 1,
+            "screenResolutionWidth": 1280,
+            "screenResolutionHeight": 720,
+            "locationHref": "https://fem.encar.com/cars/detail/41294903",
+            "locationSearch": "",
+            "locationOrigin": "https://fem.encar.com",
+            "screenOrientation": {
+              "angle": 0,
+              "type": "landscape-primary"
+            },
+            "availableScreenResolutionWidth": 1280,
+            "availableScreenResolutionHeight": 720,
+            "timezoneOffset": -540,
+            "timeZone": "Asia/Seoul",
+            "sessionStorageKey": "ENABLED",
+            "localStorageKey": "ENABLED",
+            "indexedDbKey": "ENABLED",
+            "addBehaviorKey": "NOT_SUPPORTED",
+            "openDatabaseKey": "NOT_SUPPORTED",
+            "cpuClassKey": "NOT_SUPPORTED",
+            "platformKey": "ENABLED",
+            "doNotTrackKey": "NOT_SUPPORTED",
+            "isCanvasSupported": "ENABLED",
+            "adBlockKey": "DISABLED",
+            "hasLiedLanguagesKey": "DISABLED",
+            "javaEnabled": "DISABLED",
+            "deviceClockSpeed": 1185.9000000357628,
+            "loadEventStart": 0,
+            "loadEventEnd": 0,
+            "loadTime": 0,
+            "documentLoad": 618,
+            "version": {
+              "BASE": "0.0.59",
+              "PBA": "0.0.59",
+              "BANNERS": "0.0.59"
+            },
+            "query": {},
+            "referrer": "",
+            "timestamp": 1768721704663,
+            "lastInteractionTimestamp": 1768721704663,
+            "isDevMode": false,
+            "clientHints": {
+              "architecture": "x86",
+              "bitness": "64",
+              "brands": {
+                "brands": [
+                  {
+                    "brand": "Not;A=Brand",
+                    "version": "99"
+                  },
+                  {
+                    "brand": "HeadlessChrome",
+                    "version": "139"
+                  },
+                  {
+                    "brand": "Chromium",
+                    "version": "139"
+                  }
+                ]
+              },
+              "mobile": false,
+              "model": "",
+              "platform": "macOS",
+              "platformVersion": "10_15_7",
+              "uaFullVersion": "139.0.7258.5"
+            }
+          }
+        }
+      },
+      {
+        "timestamp": "2026-01-18T16:35:05.361312",
+        "method": "POST",
+        "url": "https://firehose.ap-northeast-2.amazonaws.com/",
+        "status": 200,
+        "status_text": "OK",
+        "content_type": "application/x-amz-json-1.1",
+        "response_headers": {
+          "access-control-expose-headers": "x-amz-request-id,x-amz-id-2,x-amzn-RequestId,x-amzn-ErrorType,x-amzn-ErrorMessage,Date",
+          "content-encoding": "gzip",
+          "x-amzn-requestid": "d769dbdd-d5ab-202a-b68f-54b4fa09da1d",
+          "access-control-allow-origin": "*",
+          "content-length": "246",
+          "date": "Sun, 18 Jan 2026 07:35:05 GMT",
+          "content-type": "application/x-amz-json-1.1",
+          "x-amz-id-2": "Y+Rp4T3H2Uzf+19ID8vDn8Qg9xyCIXa5nUDwY/gG2vEcw1/KXGE2IHinRd3ah5t0A1qTYC9ObxX5dP2qoVGKtBWB4QvctRk+"
+        },
+        "body_preview": null,
+        "body_keys": null,
+        "post_data": "{\"DeliveryStreamName\":\"user-data-prod-part\",\"Record\":{\"Data\":\"eyJkYXRhIjp7InNjcmVlbm5hbWUiOiLssKjrn4nsg4HshLgiLCJldmVudHR5cGUiOiJBQ1RJT04iLCJldmVudG5hbWUiOiLssKjrn4nsnbTroKXsoJXrs7QiLCJleHRyYSI6eyJwYXRobmFtZSI6Ii9jYXJzL2RldGFpbC80MTI5NDkwMyJ9LCJwYXJhbSI6eyJhZF90eXBlIjoibm9ybWFsIiwiY2FydHlwZSI6IkNBUiIsImNhcnNlcnZpY2V0eXBlIjoiIiwiY2Fyc2VsbHR5cGUiOiIiLCJjYXJpZCI6IjQxMjk0OTAzIiwic2VsbGVyaWQiOiJ0anF6MDIiLCJwcmljZSI6IjEyNDAiLCJzdGF0dXMiOiJBRFZFUlRJU0UiLCJjYXJoaXN0b3J5IjoieSIsImF0dHJpYnV0ZXMiOiIyIn19LCJjb21tb24iOnsidXJsIjoiaHR0cHM6Ly9mZW0uZW5jYXIuY29tL2NhcnMvZGV0YWlsLzQxMjk0OTAzIiwicmVmZXJyZXIiOiIiLCJzY3JlZW4iOiIxMjgweDcyMCIsImxhbmd1YWdlIjoiZW4iLCJ1c2VyYWdlbnQiOiJNb3ppbGxhLzUuMCAoTWFjaW50b3NoOyBJbnRlbCBNYWMgT1MgWCAxMF8xNV83KSBBcHBsZVdlYktpdC81MzcuMzYiLCJzZGt2ZXJzaW9uIjoiMS4yLjgiLCJldmVudHRpbWUiOjE3Njg3MjE3MDQ3MDYsInMzdGltZSI6MTc2ODc1NDEwNCwicGNpZCI6IjE3Njg3MjE3MDQ1MjY1ODMxODg0MjY1IiwicGxhdGZvcm0iOiJwYyIsInNlcnZpY2UiOiJlbmNhciIsImh0bWxsYW5nIjoia28iLCJzZXNzaW9uaWQiOiIzNWE5ODM4Yzc2ODcyMTcwNDUyIiwibGFuZGluZ3VybCI6Imh0dHBzOi8vZmVtLmVuY2FyLmNvbS9jYXJzL2RldGFpbC80MTI5NDkwMyIsImRhdGFyb3drZXkiOiIwY2FiMDE3Njg3MjE3MDQ3MDYiLCJ1c2VyaXAiOiIyMTEuMTk0LjIyOC42MSIsInVzZXJpZCI6IiIsInVzZXJ0eXBlIjoiIiwidXNlcnBsYXRmb3JtIjoiIn19Cg==\"}}",
+        "post_data_json": {
+          "DeliveryStreamName": "user-data-prod-part",
+          "Record": {
+            "Data": "eyJkYXRhIjp7InNjcmVlbm5hbWUiOiLssKjrn4nsg4HshLgiLCJldmVudHR5cGUiOiJBQ1RJT04iLCJldmVudG5hbWUiOiLssKjrn4nsnbTroKXsoJXrs7QiLCJleHRyYSI6eyJwYXRobmFtZSI6Ii9jYXJzL2RldGFpbC80MTI5NDkwMyJ9LCJwYXJhbSI6eyJhZF90eXBlIjoibm9ybWFsIiwiY2FydHlwZSI6IkNBUiIsImNhcnNlcnZpY2V0eXBlIjoiIiwiY2Fyc2VsbHR5cGUiOiIiLCJjYXJpZCI6IjQxMjk0OTAzIiwic2VsbGVyaWQiOiJ0anF6MDIiLCJwcmljZSI6IjEyNDAiLCJzdGF0dXMiOiJBRFZFUlRJU0UiLCJjYXJoaXN0b3J5IjoieSIsImF0dHJpYnV0ZXMiOiIyIn19LCJjb21tb24iOnsidXJsIjoiaHR0cHM6Ly9mZW0uZW5jYXIuY29tL2NhcnMvZGV0YWlsLzQxMjk0OTAzIiwicmVmZXJyZXIiOiIiLCJzY3JlZW4iOiIxMjgweDcyMCIsImxhbmd1YWdlIjoiZW4iLCJ1c2VyYWdlbnQiOiJNb3ppbGxhLzUuMCAoTWFjaW50b3NoOyBJbnRlbCBNYWMgT1MgWCAxMF8xNV83KSBBcHBsZVdlYktpdC81MzcuMzYiLCJzZGt2ZXJzaW9uIjoiMS4yLjgiLCJldmVudHRpbWUiOjE3Njg3MjE3MDQ3MDYsInMzdGltZSI6MTc2ODc1NDEwNCwicGNpZCI6IjE3Njg3MjE3MDQ1MjY1ODMxODg0MjY1IiwicGxhdGZvcm0iOiJwYyIsInNlcnZpY2UiOiJlbmNhciIsImh0bWxsYW5nIjoia28iLCJzZXNzaW9uaWQiOiIzNWE5ODM4Yzc2ODcyMTcwNDUyIiwibGFuZGluZ3VybCI6Imh0dHBzOi8vZmVtLmVuY2FyLmNvbS9jYXJzL2RldGFpbC80MTI5NDkwMyIsImRhdGFyb3drZXkiOiIwY2FiMDE3Njg3MjE3MDQ3MDYiLCJ1c2VyaXAiOiIyMTEuMTk0LjIyOC42MSIsInVzZXJpZCI6IiIsInVzZXJ0eXBlIjoiIiwidXNlcnBsYXRmb3JtIjoiIn19Cg=="
+          }
+        }
+      },
+      {
+        "timestamp": "2026-01-18T16:35:05.595632",
+        "method": "POST",
+        "url": "https://wa.appsflyer.com/events?site-id=69ba833a-bc43-46b8-92b4-c56f3e2d40c5",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json",
+        "response_headers": {
+          "strict-transport-security": "max-age=31536000",
+          "access-control-allow-credentials": "true",
+          "via": "1.1 58834681d4d58edff70e15111a78d538.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "x-cache": "Miss from cloudfront",
+          "content-length": "73",
+          "x-amz-cf-id": "BryaWpnd9bIM24l50VOASVdnn96JT7NjUBxYJNxla__Rs0SNMktUNg==",
+          "date": "Sun, 18 Jan 2026 07:35:05 GMT",
+          "content-type": "application/json",
+          "x-amz-cf-pop": "ICN80-P2",
+          "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept"
+        },
+        "body_preview": {
+          "cookie": "e25e6609-52f7-48a4-b48e-86095faf0e68-p",
+          "domain": ".encar.com"
+        },
+        "body_keys": [
+          "cookie",
+          "domain"
+        ],
+        "post_data": "{\"data\":{\"eventType\":\"EVENT\",\"eventName\":\"af_car_detail\",\"qTimestamp\":1768721704538,\"afWebUserId\":\"e25e6609-52f7-48a4-b48e-86095faf0e68-p\",\"webAppId\":\"69ba833a-bc43-46b8-92b4-c56f3e2d40c5\"},\"meta\":{\"userAgent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36\",\"webDriver\":\"ENABLED\",\"languageKey\":\"en-US\",\"colorDepthKey\":24,\"cookieEnabled\":true,\"deviceMemoryKey\":8,\"pixelRatioKey\":1,\"screenResolutionWidth\":1280,\"screenResolutionHeight\":720,\"locationHref\":\"https://fem.encar.com/cars/detail/41294903\",\"locationSearch\":\"\",\"locationOrigin\":\"https://fem.encar.com\",\"screenOrientation\":{\"angle\":0,\"type\":\"landscape-primary\"},\"availableScreenResolutionWidth\":1280,\"availableScreenResolutionHeight\":720,\"timezoneOffset\":-540,\"timeZone\":\"Asia/Seoul\",\"sessionStorageKey\":\"ENABLED\",\"localStorageKey\":\"ENABLED\",\"indexedDbKey\":\"ENABLED\",\"addBehaviorKey\":\"NOT_SUPPORTED\",\"openDatabaseKey\":\"NOT_SUPPORTED\",\"cpuClassKey\":\"NOT_SUPPORTED\",\"platformKey\":\"ENABLED\",\"doNotTrackKey\":\"NOT_SUPPORTED\",\"isCanvasSupported\":\"ENABLED\",\"adBlockKey\":\"DISABLED\",\"hasLiedLanguagesKey\":\"DISABLED\",\"javaEnabled\":\"DISABLED\",\"deviceClockSpeed\":1185.9000000357628,\"loadEventStart\":0,\"loadEventEnd\":0,\"loadTime\":0,\"documentLoad\":618,\"version\":{\"BASE\":\"0.0.59\",\"PBA\":\"0.0.59\",\"BANNERS\":\"0.0.59\"},\"query\":{},\"referrer\":\"\",\"timestamp\":1768721705329,\"lastInteractionTimestamp\":1768721704663,\"isDevMode\":false,\"clientHints\":{\"architecture\":\"x86\",\"bitness\":\"64\",\"brands\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}]},\"mobile\":false,\"model\":\"\",\"platform\":\"macOS\",\"platformVersion\":\"10_15_7\",\"uaFullVersion\":\"139.0.7258.5\"}}}",
+        "post_data_json": {
+          "data": {
+            "eventType": "EVENT",
+            "eventName": "af_car_detail",
+            "qTimestamp": 1768721704538,
+            "afWebUserId": "e25e6609-52f7-48a4-b48e-86095faf0e68-p",
+            "webAppId": "69ba833a-bc43-46b8-92b4-c56f3e2d40c5"
+          },
+          "meta": {
+            "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+            "webDriver": "ENABLED",
+            "languageKey": "en-US",
+            "colorDepthKey": 24,
+            "cookieEnabled": true,
+            "deviceMemoryKey": 8,
+            "pixelRatioKey": 1,
+            "screenResolutionWidth": 1280,
+            "screenResolutionHeight": 720,
+            "locationHref": "https://fem.encar.com/cars/detail/41294903",
+            "locationSearch": "",
+            "locationOrigin": "https://fem.encar.com",
+            "screenOrientation": {
+              "angle": 0,
+              "type": "landscape-primary"
+            },
+            "availableScreenResolutionWidth": 1280,
+            "availableScreenResolutionHeight": 720,
+            "timezoneOffset": -540,
+            "timeZone": "Asia/Seoul",
+            "sessionStorageKey": "ENABLED",
+            "localStorageKey": "ENABLED",
+            "indexedDbKey": "ENABLED",
+            "addBehaviorKey": "NOT_SUPPORTED",
+            "openDatabaseKey": "NOT_SUPPORTED",
+            "cpuClassKey": "NOT_SUPPORTED",
+            "platformKey": "ENABLED",
+            "doNotTrackKey": "NOT_SUPPORTED",
+            "isCanvasSupported": "ENABLED",
+            "adBlockKey": "DISABLED",
+            "hasLiedLanguagesKey": "DISABLED",
+            "javaEnabled": "DISABLED",
+            "deviceClockSpeed": 1185.9000000357628,
+            "loadEventStart": 0,
+            "loadEventEnd": 0,
+            "loadTime": 0,
+            "documentLoad": 618,
+            "version": {
+              "BASE": "0.0.59",
+              "PBA": "0.0.59",
+              "BANNERS": "0.0.59"
+            },
+            "query": {},
+            "referrer": "",
+            "timestamp": 1768721705329,
+            "lastInteractionTimestamp": 1768721704663,
+            "isDevMode": false,
+            "clientHints": {
+              "architecture": "x86",
+              "bitness": "64",
+              "brands": {
+                "brands": [
+                  {
+                    "brand": "Not;A=Brand",
+                    "version": "99"
+                  },
+                  {
+                    "brand": "HeadlessChrome",
+                    "version": "139"
+                  },
+                  {
+                    "brand": "Chromium",
+                    "version": "139"
+                  }
+                ]
+              },
+              "mobile": false,
+              "model": "",
+              "platform": "macOS",
+              "platformVersion": "10_15_7",
+              "uaFullVersion": "139.0.7258.5"
+            }
+          }
+        }
+      },
+      {
+        "timestamp": "2026-01-18T16:35:05.624791",
+        "method": "GET",
+        "url": "https://wa.onelink.me/v1/onelink?af_id=e25e6609-52f7-48a4-b48e-86095faf0e68-p",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "via": "1.1 89fe6194322eb92ad73ad05b274371f2.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "x-cache": "Miss from cloudfront",
+          "content-length": "51",
+          "x-amz-cf-id": "B5Y6bQQ921aR0rGxckBZyHCwyHvtO1x7pFB2vHFBxPUHtK2mgDrqNA==",
+          "date": "Sun, 18 Jan 2026 07:35:05 GMT",
+          "content-type": "application/json",
+          "x-amz-cf-pop": "ICN80-P1",
+          "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept"
+        },
+        "body_preview": {
+          "cookie": "e25e6609-52f7-48a4-b48e-86095faf0e68-p"
+        },
+        "body_keys": [
+          "cookie"
+        ]
+      },
+      {
+        "timestamp": "2026-01-18T16:35:05.687413",
+        "method": "GET",
+        "url": "https://bc.ad.daum.net/bc?d=%7B%22track_id%22%3A%226315438720142102521%22%2C%22event_code%22%3A%22PageView%22%2C%22params%22%3A%7B%22tag%22%3A%22car_detail%22%7D%2C%22props%22%3A%7B%22lmt%22%3A%22N%22%7D%2C%22site%22%3A%7B%22identifier%22%3A%22fem.encar.com%22%7D%2C%22sdk%22%3A%7B%22type%22%3A%22WEB%22%2C%22version%22%3A%221.6.4%22%2C%22tpc%22%3A%22Y%22%7D%2C%22page%22%3A%7B%22url%22%3A%22https%3A%2F%2Ffem.encar.com%2Fcars%2Fdetail%2F41294903%22%2C%22is_frame_env%22%3Afalse%7D%2C%22device%22%3A%7B%22dnt%22%3A%22N%22%2C%22device_type%22%3A%22pc%22%2C%22is_mobile%22%3A%22N%22%2C%22browser%22%3A%22HeadlessChrome%22%2C%22browser_version%22%3A%22139.0.7258.5%22%2C%22os%22%3A%22macOS%22%2C%22os_version%22%3A%2210_15_7%22%7D%7D",
+        "status": 204,
+        "status_text": "",
+        "content_type": "",
+        "response_headers": {
+          "strict-transport-security": "max-age=31536000 ; includeSubDomains",
+          "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+          "pragma": "no-cache",
+          "access-control-allow-credentials": "true",
+          "x-content-type-options": "nosniff",
+          "expires": "0",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "x-xss-protection": "0",
+          "date": "Sun, 18 Jan 2026 07:35:05 GMT",
+          "vary": "Origin,Access-Control-Request-Method,Access-Control-Request-Headers",
+          "x-kakao-aid": "",
+          "x-frame-options": "DENY"
+        },
+        "body_preview": null,
+        "body_keys": null
+      },
+      {
+        "timestamp": "2026-01-18T16:35:05.710131",
+        "method": "GET",
+        "url": "https://bc.ad.daum.net/bc?d=%7B%22track_id%22%3A%226315438720142102521%22%2C%22event_code%22%3A%22PageView%22%2C%22params%22%3A%7B%7D%2C%22props%22%3A%7B%22lmt%22%3A%22N%22%7D%2C%22site%22%3A%7B%22identifier%22%3A%22fem.encar.com%22%7D%2C%22sdk%22%3A%7B%22type%22%3A%22WEB%22%2C%22version%22%3A%221.6.4%22%2C%22tpc%22%3A%22Y%22%7D%2C%22page%22%3A%7B%22url%22%3A%22https%3A%2F%2Ffem.encar.com%2Fcars%2Fdetail%2F41294903%22%2C%22is_frame_env%22%3Afalse%7D%2C%22device%22%3A%7B%22dnt%22%3A%22N%22%2C%22device_type%22%3A%22pc%22%2C%22is_mobile%22%3A%22N%22%2C%22browser%22%3A%22HeadlessChrome%22%2C%22browser_version%22%3A%22139.0.7258.5%22%2C%22os%22%3A%22macOS%22%2C%22os_version%22%3A%2210_15_7%22%7D%7D",
+        "status": 204,
+        "status_text": "",
+        "content_type": "",
+        "response_headers": {
+          "strict-transport-security": "max-age=31536000 ; includeSubDomains",
+          "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+          "pragma": "no-cache",
+          "access-control-allow-credentials": "true",
+          "x-content-type-options": "nosniff",
+          "expires": "0",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "x-xss-protection": "0",
+          "date": "Sun, 18 Jan 2026 07:35:05 GMT",
+          "vary": "Origin,Access-Control-Request-Method,Access-Control-Request-Headers",
+          "x-kakao-aid": "",
+          "x-frame-options": "DENY"
+        },
+        "body_preview": null,
+        "body_keys": null
+      }
+    ],
+    "embedded_data_keys": {
+      "preloadedState": null
+    }
+  },
+  "history_page": {
+    "total_requests": 65,
+    "api_calls_count": 10,
+    "api_calls": [
+      {
+        "timestamp": "2026-01-18T16:35:12.278470",
+        "method": "POST",
+        "url": "https://www.google.com/ccm/collect?frm=0&en=page_view&dr=car.encar.com&dl=https%3A%2F%2Ffem.encar.com%2Flogin&scrsrc=www.googletagmanager.com&rnd=1766881075.1768721712&dt=%EB%A1%9C%EA%B7%B8%EC%9D%B8%20%3A%20%EC%97%94%EC%B9%B4%20-%20%EB%93%9C%EB%A6%BC%EC%B9%B4%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EC%97%94%EC%B9%B4&auid=2067055480.1768721712&navt=n&npa=0&gtm=45He61e1h1v838732028za200zd838732028xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~105391252~115938465~115938469~115985661~116682876~116988315~117041588&tft=1768721712059&tfd=342&apve=1&apvf=f",
+        "status": 200,
+        "status_text": "",
+        "content_type": "",
+        "response_headers": {},
+        "body_preview": null,
+        "body_keys": null,
+        "post_data": null,
+        "post_data_json": null
+      },
+      {
+        "timestamp": "2026-01-18T16:35:12.477518",
+        "method": "GET",
+        "url": "https://nam.veta.naver.com/nac/2",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json",
+        "response_headers": {
+          "content-encoding": "gzip",
+          "access-control-allow-credentials": "true",
+          "referrer-policy": "unsafe-url",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "date": "Sun, 18 Jan 2026 07:35:12 GMT",
+          "content-type": "application/json",
+          "vary": "Origin",
+          "server": "nfront"
+        },
+        "body_preview": {
+          "nac": "uy5uB8QD1GZ6"
+        },
+        "body_keys": [
+          "nac"
+        ]
+      },
+      {
+        "timestamp": "2026-01-18T16:35:12.495590",
+        "method": "POST",
+        "url": "https://cognito-identity.ap-northeast-2.amazonaws.com/",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/x-amz-json-1.1",
+        "response_headers": {
+          "x-amzn-requestid": "134055ce-7872-43af-b30e-bc36273cecee",
+          "strict-transport-security": "max-age=31536000; includeSubDomains",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "x-amzn-RequestId,x-amzn-ErrorType,x-amzn-ErrorMessage,Date",
+          "content-length": "68",
+          "date": "Sun, 18 Jan 2026 07:35:12 GMT",
+          "content-type": "application/x-amz-json-1.1"
+        },
+        "body_preview": null,
+        "body_keys": null,
+        "post_data": "{\"IdentityPoolId\":\"ap-northeast-2:7fbb4026-7b49-4ca4-a93e-bfae7bf48d3d\"}",
+        "post_data_json": {
+          "IdentityPoolId": "ap-northeast-2:7fbb4026-7b49-4ca4-a93e-bfae7bf48d3d"
+        }
+      },
+      {
+        "timestamp": "2026-01-18T16:35:12.562226",
+        "method": "POST",
+        "url": "https://cognito-identity.ap-northeast-2.amazonaws.com/",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/x-amz-json-1.1",
+        "response_headers": {
+          "x-amzn-requestid": "2e582d87-18cf-4d88-8d73-debf5a8eb3c0",
+          "strict-transport-security": "max-age=31536000; includeSubDomains",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "x-amzn-RequestId,x-amzn-ErrorType,x-amzn-ErrorMessage,Date",
+          "content-length": "1809",
+          "date": "Sun, 18 Jan 2026 07:35:12 GMT",
+          "content-type": "application/x-amz-json-1.1"
+        },
+        "body_preview": null,
+        "body_keys": null,
+        "post_data": "{\"IdentityId\":\"ap-northeast-2:4803ab9a-5e67-c57a-39e0-ca66a083cc5c\"}",
+        "post_data_json": {
+          "IdentityId": "ap-northeast-2:4803ab9a-5e67-c57a-39e0-ca66a083cc5c"
+        }
+      },
+      {
+        "timestamp": "2026-01-18T16:35:12.562394",
+        "method": "POST",
+        "url": "https://sentry.io/api/1552356/envelope/?sentry_key=e8f81f81ffdb466080191a409dfd30fa&sentry_version=7&sentry_client=sentry.javascript.browser%2F8.20.0",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json",
+        "response_headers": {
+          "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+          "access-control-expose-headers": "x-sentry-error,x-sentry-rate-limits,retry-after",
+          "x-envoy-upstream-service-time": "0",
+          "cross-origin-resource-policy": "cross-origin",
+          "via": "1.1 google",
+          "access-control-allow-origin": "*",
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "content-length": "2",
+          "date": "Sun, 18 Jan 2026 07:35:12 GMT",
+          "content-type": "application/json",
+          "vary": "origin, access-control-request-method, access-control-request-headers",
+          "server": "nginx"
+        },
+        "body_preview": {},
+        "body_keys": [],
+        "post_data": "{\"sent_at\":\"2026-01-18T07:35:12.269Z\",\"sdk\":{\"name\":\"sentry.javascript.browser\",\"version\":\"8.20.0\"}}\n{\"type\":\"session\"}\n{\"sid\":\"1362c31496e643188f14d476f6c76205\",\"init\":true,\"started\":\"2026-01-18T07:35:12.268Z\",\"timestamp\":\"2026-01-18T07:35:12.269Z\",\"status\":\"ok\",\"errors\":0,\"attrs\":{\"release\":\"45d0dd6d737414aceb02beee950ad4ec9e354409\",\"environment\":\"prod\",\"user_agent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36\"}}"
+      },
+      {
+        "timestamp": "2026-01-18T16:35:12.588399",
+        "method": "GET",
+        "url": "https://wa.onelink.me/v1/onelink",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "via": "1.1 35e0cfb7e7a93bcb48d4e963271ef83e.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "x-cache": "Miss from cloudfront",
+          "content-length": "13",
+          "x-amz-cf-id": "3kUTiQdrEzSKlS6DOZBIHvaHfu6xF2DhhDzAN9n-Y0tz2AmA1MllCA==",
+          "date": "Sun, 18 Jan 2026 07:35:12 GMT",
+          "content-type": "application/json",
+          "x-amz-cf-pop": "ICN80-P1",
+          "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept"
+        },
+        "body_preview": {
+          "cookie": ""
+        },
+        "body_keys": [
+          "cookie"
+        ]
+      },
+      {
+        "timestamp": "2026-01-18T16:35:12.894507",
+        "method": "POST",
+        "url": "https://wa.appsflyer.com/events?site-id=69ba833a-bc43-46b8-92b4-c56f3e2d40c5",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json",
+        "response_headers": {
+          "strict-transport-security": "max-age=31536000",
+          "access-control-allow-credentials": "true",
+          "via": "1.1 f649cb34bf78b6cba907a1faa002a0b6.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "x-cache": "Miss from cloudfront",
+          "content-length": "73",
+          "x-amz-cf-id": "ZdUAPrMjNswVcx9_C5as16RTOmZR_WZqWm82KSza8_VgOGA6heZrtg==",
+          "date": "Sun, 18 Jan 2026 07:35:12 GMT",
+          "content-type": "application/json",
+          "x-amz-cf-pop": "ICN80-P2",
+          "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept"
+        },
+        "body_preview": {
+          "cookie": "2c4634f5-be84-4e3f-9c1d-8b52720342b8-p",
+          "domain": ".encar.com"
+        },
+        "body_keys": [
+          "cookie",
+          "domain"
+        ],
+        "post_data": "{\"data\":{\"eventType\":\"LOAD\",\"webAppId\":\"69ba833a-bc43-46b8-92b4-c56f3e2d40c5\"},\"meta\":{\"userAgent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36\",\"webDriver\":\"ENABLED\",\"languageKey\":\"en-US\",\"colorDepthKey\":24,\"cookieEnabled\":true,\"deviceMemoryKey\":8,\"pixelRatioKey\":1,\"screenResolutionWidth\":1280,\"screenResolutionHeight\":720,\"locationHref\":\"https://fem.encar.com/login?returnUrl=https%3A%2F%2Fcar.encar.com%2Fhistory%3FcarId%3D41294903\",\"locationSearch\":\"?returnUrl=https%3A%2F%2Fcar.encar.com%2Fhistory%3FcarId%3D41294903\",\"locationOrigin\":\"https://fem.encar.com\",\"screenOrientation\":{\"angle\":0,\"type\":\"landscape-primary\"},\"availableScreenResolutionWidth\":1280,\"availableScreenResolutionHeight\":720,\"timezoneOffset\":-540,\"timeZone\":\"Asia/Seoul\",\"sessionStorageKey\":\"ENABLED\",\"localStorageKey\":\"ENABLED\",\"indexedDbKey\":\"ENABLED\",\"addBehaviorKey\":\"NOT_SUPPORTED\",\"openDatabaseKey\":\"NOT_SUPPORTED\",\"cpuClassKey\":\"NOT_SUPPORTED\",\"platformKey\":\"ENABLED\",\"doNotTrackKey\":\"NOT_SUPPORTED\",\"isCanvasSupported\":\"ENABLED\",\"adBlockKey\":\"DISABLED\",\"hasLiedLanguagesKey\":\"DISABLED\",\"javaEnabled\":\"DISABLED\",\"deviceClockSpeed\":585.9000000357628,\"loadEventStart\":0,\"loadEventEnd\":0,\"loadTime\":0,\"documentLoad\":559,\"version\":{\"BASE\":\"0.0.59\",\"PBA\":\"0.0.59\",\"BANNERS\":\"0.0.59\"},\"query\":{\"returnUrl\":\"https://car.encar.com/history?carId=41294903\"},\"referrer\":\"https://car.encar.com/\",\"timestamp\":1768721712303,\"lastInteractionTimestamp\":1768721712303,\"isDevMode\":false,\"clientHints\":{\"architecture\":\"x86\",\"bitness\":\"64\",\"brands\":{\"brands\":[{\"brand\":\"Not;A=Brand\",\"version\":\"99\"},{\"brand\":\"HeadlessChrome\",\"version\":\"139\"},{\"brand\":\"Chromium\",\"version\":\"139\"}]},\"mobile\":false,\"model\":\"\",\"platform\":\"macOS\",\"platformVersion\":\"10_15_7\",\"uaFullVersion\":\"139.0.7258.5\"}}}",
+        "post_data_json": {
+          "data": {
+            "eventType": "LOAD",
+            "webAppId": "69ba833a-bc43-46b8-92b4-c56f3e2d40c5"
+          },
+          "meta": {
+            "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+            "webDriver": "ENABLED",
+            "languageKey": "en-US",
+            "colorDepthKey": 24,
+            "cookieEnabled": true,
+            "deviceMemoryKey": 8,
+            "pixelRatioKey": 1,
+            "screenResolutionWidth": 1280,
+            "screenResolutionHeight": 720,
+            "locationHref": "https://fem.encar.com/login?returnUrl=https%3A%2F%2Fcar.encar.com%2Fhistory%3FcarId%3D41294903",
+            "locationSearch": "?returnUrl=https%3A%2F%2Fcar.encar.com%2Fhistory%3FcarId%3D41294903",
+            "locationOrigin": "https://fem.encar.com",
+            "screenOrientation": {
+              "angle": 0,
+              "type": "landscape-primary"
+            },
+            "availableScreenResolutionWidth": 1280,
+            "availableScreenResolutionHeight": 720,
+            "timezoneOffset": -540,
+            "timeZone": "Asia/Seoul",
+            "sessionStorageKey": "ENABLED",
+            "localStorageKey": "ENABLED",
+            "indexedDbKey": "ENABLED",
+            "addBehaviorKey": "NOT_SUPPORTED",
+            "openDatabaseKey": "NOT_SUPPORTED",
+            "cpuClassKey": "NOT_SUPPORTED",
+            "platformKey": "ENABLED",
+            "doNotTrackKey": "NOT_SUPPORTED",
+            "isCanvasSupported": "ENABLED",
+            "adBlockKey": "DISABLED",
+            "hasLiedLanguagesKey": "DISABLED",
+            "javaEnabled": "DISABLED",
+            "deviceClockSpeed": 585.9000000357628,
+            "loadEventStart": 0,
+            "loadEventEnd": 0,
+            "loadTime": 0,
+            "documentLoad": 559,
+            "version": {
+              "BASE": "0.0.59",
+              "PBA": "0.0.59",
+              "BANNERS": "0.0.59"
+            },
+            "query": {
+              "returnUrl": "https://car.encar.com/history?carId=41294903"
+            },
+            "referrer": "https://car.encar.com/",
+            "timestamp": 1768721712303,
+            "lastInteractionTimestamp": 1768721712303,
+            "isDevMode": false,
+            "clientHints": {
+              "architecture": "x86",
+              "bitness": "64",
+              "brands": {
+                "brands": [
+                  {
+                    "brand": "Not;A=Brand",
+                    "version": "99"
+                  },
+                  {
+                    "brand": "HeadlessChrome",
+                    "version": "139"
+                  },
+                  {
+                    "brand": "Chromium",
+                    "version": "139"
+                  }
+                ]
+              },
+              "mobile": false,
+              "model": "",
+              "platform": "macOS",
+              "platformVersion": "10_15_7",
+              "uaFullVersion": "139.0.7258.5"
+            }
+          }
+        }
+      },
+      {
+        "timestamp": "2026-01-18T16:35:12.908467",
+        "method": "POST",
+        "url": "https://firehose.ap-northeast-2.amazonaws.com/",
+        "status": 200,
+        "status_text": "OK",
+        "content_type": "application/x-amz-json-1.1",
+        "response_headers": {
+          "access-control-expose-headers": "x-amz-request-id,x-amz-id-2,x-amzn-RequestId,x-amzn-ErrorType,x-amzn-ErrorMessage,Date",
+          "content-encoding": "gzip",
+          "x-amzn-requestid": "c9fa69d0-c89d-0192-a81c-e6a1a97f0eac",
+          "access-control-allow-origin": "*",
+          "content-length": "247",
+          "date": "Sun, 18 Jan 2026 07:35:13 GMT",
+          "content-type": "application/x-amz-json-1.1",
+          "x-amz-id-2": "AwTlO+zQVjanX9bW4M6KIkYPd32Hj+p+oqKZKMPPibxmExaVnLN0JNtv0vxy9ofFttRlBcRt7MpPGAair5IQmNWivg0tfUGP"
+        },
+        "body_preview": null,
+        "body_keys": null,
+        "post_data": "{\"DeliveryStreamName\":\"user-data-prod-part\",\"Record\":{\"Data\":\"eyJkYXRhIjp7InNjcmVlbm5hbWUiOiLroZzqt7jsnbgiLCJldmVudHR5cGUiOiJWSUVXIiwiZXZlbnRuYW1lIjoiIiwiZXh0cmEiOnsicGF0aG5hbWUiOiIvbG9naW4ifSwicGFyYW0iOnt9fSwiY29tbW9uIjp7InVybCI6Imh0dHBzOi8vZmVtLmVuY2FyLmNvbS9sb2dpbj9yZXR1cm5Vcmw9aHR0cHMlM0ElMkYlMkZjYXIuZW5jYXIuY29tJTJGaGlzdG9yeSUzRmNhcklkJTNENDEyOTQ5MDMiLCJyZWZlcnJlciI6Imh0dHBzOi8vY2FyLmVuY2FyLmNvbS8iLCJzY3JlZW4iOiIxMjgweDcyMCIsImxhbmd1YWdlIjoiZW4iLCJ1c2VyYWdlbnQiOiJNb3ppbGxhLzUuMCAoTWFjaW50b3NoOyBJbnRlbCBNYWMgT1MgWCAxMF8xNV83KSBBcHBsZVdlYktpdC81MzcuMzYiLCJzZGt2ZXJzaW9uIjoiMS4yLjgiLCJldmVudHRpbWUiOjE3Njg3MjE3MTI0NzQsInMzdGltZSI6MTc2ODc1NDExMiwicGNpZCI6IjE3Njg3MjE3MTIxMDE3NjI0NjY5Mjg5IiwicGxhdGZvcm0iOiJwYyIsInNlcnZpY2UiOiJlbmNhciIsImh0bWxsYW5nIjoia28iLCJzZXNzaW9uaWQiOiI1ZTRkMTEwYzc2ODcyMTcxMjEwIiwibGFuZGluZ3VybCI6Imh0dHBzOi8vZmVtLmVuY2FyLmNvbS9sb2dpbj9yZXR1cm5Vcmw9aHR0cHMlM0ElMkYlMkZjYXIuZW5jYXIuY29tJTJGaGlzdG9yeSUzRmNhcklkJTNENDEyOTQ5MDMiLCJkYXRhcm93a2V5IjoiYmRlYTUxNzY4NzIxNzEyNDc0IiwidXNlcmlwIjoiMjExLjE5NC4yMjguNjEiLCJ1c2VyaWQiOiIiLCJ1c2VydHlwZSI6IiIsInVzZXJwbGF0Zm9ybSI6IiJ9fQo=\"}}",
+        "post_data_json": {
+          "DeliveryStreamName": "user-data-prod-part",
+          "Record": {
+            "Data": "eyJkYXRhIjp7InNjcmVlbm5hbWUiOiLroZzqt7jsnbgiLCJldmVudHR5cGUiOiJWSUVXIiwiZXZlbnRuYW1lIjoiIiwiZXh0cmEiOnsicGF0aG5hbWUiOiIvbG9naW4ifSwicGFyYW0iOnt9fSwiY29tbW9uIjp7InVybCI6Imh0dHBzOi8vZmVtLmVuY2FyLmNvbS9sb2dpbj9yZXR1cm5Vcmw9aHR0cHMlM0ElMkYlMkZjYXIuZW5jYXIuY29tJTJGaGlzdG9yeSUzRmNhcklkJTNENDEyOTQ5MDMiLCJyZWZlcnJlciI6Imh0dHBzOi8vY2FyLmVuY2FyLmNvbS8iLCJzY3JlZW4iOiIxMjgweDcyMCIsImxhbmd1YWdlIjoiZW4iLCJ1c2VyYWdlbnQiOiJNb3ppbGxhLzUuMCAoTWFjaW50b3NoOyBJbnRlbCBNYWMgT1MgWCAxMF8xNV83KSBBcHBsZVdlYktpdC81MzcuMzYiLCJzZGt2ZXJzaW9uIjoiMS4yLjgiLCJldmVudHRpbWUiOjE3Njg3MjE3MTI0NzQsInMzdGltZSI6MTc2ODc1NDExMiwicGNpZCI6IjE3Njg3MjE3MTIxMDE3NjI0NjY5Mjg5IiwicGxhdGZvcm0iOiJwYyIsInNlcnZpY2UiOiJlbmNhciIsImh0bWxsYW5nIjoia28iLCJzZXNzaW9uaWQiOiI1ZTRkMTEwYzc2ODcyMTcxMjEwIiwibGFuZGluZ3VybCI6Imh0dHBzOi8vZmVtLmVuY2FyLmNvbS9sb2dpbj9yZXR1cm5Vcmw9aHR0cHMlM0ElMkYlMkZjYXIuZW5jYXIuY29tJTJGaGlzdG9yeSUzRmNhcklkJTNENDEyOTQ5MDMiLCJkYXRhcm93a2V5IjoiYmRlYTUxNzY4NzIxNzEyNDc0IiwidXNlcmlwIjoiMjExLjE5NC4yMjguNjEiLCJ1c2VyaWQiOiIiLCJ1c2VydHlwZSI6IiIsInVzZXJwbGF0Zm9ybSI6IiJ9fQo="
+          }
+        }
+      },
+      {
+        "timestamp": "2026-01-18T16:35:12.939151",
+        "method": "GET",
+        "url": "https://bc.ad.daum.net/bc?d=%7B%22track_id%22%3A%226315438720142102521%22%2C%22event_code%22%3A%22PageView%22%2C%22params%22%3A%7B%7D%2C%22props%22%3A%7B%22lmt%22%3A%22N%22%7D%2C%22site%22%3A%7B%22identifier%22%3A%22fem.encar.com%22%7D%2C%22sdk%22%3A%7B%22type%22%3A%22WEB%22%2C%22version%22%3A%221.6.4%22%2C%22tpc%22%3A%22Y%22%7D%2C%22page%22%3A%7B%22url%22%3A%22https%3A%2F%2Ffem.encar.com%2Flogin%3FreturnUrl%3Dhttps%253A%252F%252Fcar.encar.com%252Fhistory%253FcarId%253D41294903%22%2C%22ref_url%22%3A%22https%3A%2F%2Fcar.encar.com%2F%22%2C%22is_frame_env%22%3Afalse%7D%2C%22device%22%3A%7B%22dnt%22%3A%22N%22%2C%22device_type%22%3A%22pc%22%2C%22is_mobile%22%3A%22N%22%2C%22browser%22%3A%22HeadlessChrome%22%2C%22browser_version%22%3A%22139.0.7258.5%22%2C%22os%22%3A%22macOS%22%2C%22os_version%22%3A%2210_15_7%22%7D%7D",
+        "status": 204,
+        "status_text": "",
+        "content_type": "",
+        "response_headers": {
+          "strict-transport-security": "max-age=31536000 ; includeSubDomains",
+          "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+          "pragma": "no-cache",
+          "access-control-allow-credentials": "true",
+          "x-content-type-options": "nosniff",
+          "expires": "0",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "x-xss-protection": "0",
+          "date": "Sun, 18 Jan 2026 07:35:13 GMT",
+          "vary": "Origin,Access-Control-Request-Method,Access-Control-Request-Headers",
+          "x-kakao-aid": "",
+          "x-frame-options": "DENY"
+        },
+        "body_preview": null,
+        "body_keys": null
+      },
+      {
+        "timestamp": "2026-01-18T16:35:13.149900",
+        "method": "GET",
+        "url": "https://wa.onelink.me/v1/onelink?af_id=2c4634f5-be84-4e3f-9c1d-8b52720342b8-p",
+        "status": 200,
+        "status_text": "",
+        "content_type": "application/json",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "via": "1.1 35e0cfb7e7a93bcb48d4e963271ef83e.cloudfront.net (CloudFront)",
+          "access-control-allow-origin": "https://fem.encar.com",
+          "x-cache": "Miss from cloudfront",
+          "content-length": "51",
+          "x-amz-cf-id": "WNufO3ytnMKbiBtsXCYJg9Dneld66-QNZFBD72pxJ3fRs7PeTHj4pg==",
+          "date": "Sun, 18 Jan 2026 07:35:13 GMT",
+          "content-type": "application/json",
+          "x-amz-cf-pop": "ICN80-P1",
+          "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept"
+        },
+        "body_preview": {
+          "cookie": "2c4634f5-be84-4e3f-9c1d-8b52720342b8-p"
+        },
+        "body_keys": [
+          "cookie"
+        ]
+      }
+    ],
+    "embedded_data_keys": {
+      "nextData_pageProps": null
+    }
+  }
+}
